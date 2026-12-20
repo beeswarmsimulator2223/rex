@@ -1,0 +1,745 @@
+path	git_blob	bytes	lines	require_hits	function_hits	error_hits
+ReplicatedFirst/LocalScript.lua	598ed9f9a8a34c9e8e084920f148b95a7bba5524	1263	41	1	2	0
+ReplicatedFirst/RemotePrewarm.lua	241681507c953234ed89953ba51c9b2cb3d88e9a	2299	77	0	15	0
+ReplicatedFirst/contentprovider2.lua	467abdda690a3e1c8cc2e9d01c41df52960d95a5	7427	271	1	7	0
+ReplicatedFirst/contentprovider2/hints.lua	1532798e1415ad5c79fdd4ba0fe65dfdbf38527e	13137	186	0	0	0
+ReplicatedFirst/qualitycontrol.lua	d6cfe9b75765bac6ba4fd1fabc71b0cdf0a0cea1	4631	166	0	1	0
+ReplicatedFirst/set_tier.lua	c90e20ff4696ca31ee7e2d883509d308f8d2ad5d	3135	126	0	3	0
+ReplicatedFirst/yo.lua	e97e06e7c45fd168acd69f4505b0a7d9c7e44e0b	1328	35	1	3	0
+ReplicatedFirst/zWeatherClient.lua	0b77535086eab163126a3a8d11149201d98dfc22	3546	97	0	2	0
+ReplicatedStorage/AWESOME FLAG/FLAG SCRIPT!!!.lua	cf4b76faeccd8adb51b6b42c388d29acab61174b	184	4	1	0	0
+ReplicatedStorage/AircraftFailures.lua	3dc4e4fb742751dce24b46d138715b5d64720174	15801	543	0	8	0
+ReplicatedStorage/AntennaModuleScript.lua	c4fffe61f04f516b371ad7a5528edddaa423930e	2906	78	1	4	0
+ReplicatedStorage/BabadooFolder_garage/Babadoo.lua	dd8fadda8455a8020b04e210f60dfe5eb434e351	32128	658	2	5	0
+ReplicatedStorage/BabadooFolder_garage/BabadooF.lua	293e89600175668c85b01f1fa95a1d0bd4738f12	52480	932	2	5	0
+ReplicatedStorage/BabadooFolder_garage/BabadooFR.lua	46131fe0881d10f2530b63e0f2ba38f2df125d31	63593	1088	2	6	0
+ReplicatedStorage/BabadooFolder_garage/BabadooFRORIGINAL.lua	50d47c5ef87e85e479dfade2c46e45a81e5c791c	54908	938	2	5	0
+ReplicatedStorage/BabadooFolder_garage/BabadooFRRoller.lua	56de4038c9a2e703eed8d2ed9a3bab16871a8283	67629	1207	2	6	0
+ReplicatedStorage/BabadooFolder_garage/BabadooFRRollerTEST2.lua	98ac3d016c907c2d2cdc6b26a072a58c4f0d74e8	67315	1206	2	6	0
+ReplicatedStorage/BabadooFolder_garage/BabadooFRoller.lua	2fa1d56514f893236d6644306a12ad0c7db496eb	62419	1133	2	6	0
+ReplicatedStorage/BabadooFolder_garage/BabadooR.lua	09ad631d30efaf46da241de6bcadb553fc773904	53167	939	2	5	0
+ReplicatedStorage/BabadooFolder_garage/BabadooReturnRoller.lua	e5a4b4e076f28e80afb257cc1b533fdbc5bbbff9	62933	1139	2	6	0
+ReplicatedStorage/BabadooFolder_garage/BabadooWheels.lua	a418ebbf76c92ee8321910084394e5060a754997	14237	319	1	2	0
+ReplicatedStorage/BabadooFolder_garage/TrackEffects.lua	46c0e5e6e2fdfd4087302f229e8fc4651e5c43c0	17079	384	0	3	0
+ReplicatedStorage/BabadooFolder_garage/TrackUtils.lua	404d37a0d463bc981b90b9c57412e7e995dc26a0	12516	419	0	17	0
+ReplicatedStorage/BlueprintButtonFrame/TextButton/Frame/Frame/Container/Mater/TextLabel/MouseoverUltra.lua	5f1f3d1f57633f1fbe1cce52f13c9c8e00108f2b	10426	301	3	7	0
+ReplicatedStorage/BlueprintButtonFrame/TextButton/Frame/LocalScript.lua	8aaacb7cdddfe8e76d02f7e1501a8849ac4dab11	7268	183	0	6	0
+ReplicatedStorage/CC.lua	4b15849446d82788d349bfb787e4100587c13b44	4409	218	0	7	0
+ReplicatedStorage/CharacterIK/Auto.lua	aa0d33a54670221f6c92c72d8c3b6d1b93b1ea59	18566	786	0	17	0
+ReplicatedStorage/CharacterIK/Client.lua	908002b7b141d00f33686aeac83850178cd0a5c9	12701	406	9	20	0
+ReplicatedStorage/CharacterIK/Climb.lua	afced83e992713ea4de64ecd37701348a6b12bc3	24876	895	2	18	0
+ReplicatedStorage/CharacterIK/Gait.lua	6e741a2715c297191d0bdb20f96c89ec839e348a	3983	166	0	6	0
+ReplicatedStorage/CharacterIK/Gun.lua	dceee1dd5b006aaa60cc3d55072f6225cd6498dd	38874	1192	2	35	0
+ReplicatedStorage/CharacterIK/Hatch.lua	2978c9814065e7d228676319d27b505ffbb2a2fa	8397	301	0	12	0
+ReplicatedStorage/CharacterIK/Hold.lua	39ee92a5897b92ca8d69eb75f3c45c0b3c5cbcf3	29050	855	2	14	0
+ReplicatedStorage/CharacterIK/Idle.lua	3e784cfb1e30b03a22cc54a931fea5255b0438e7	108194	2696	0	19	0
+ReplicatedStorage/CharacterIK/Input.lua	8d112019c3155df147488db480fbb7e945ba0247	88255	2447	11	40	0
+ReplicatedStorage/CharacterIK/Launcher.lua	481117ff0a83c93c28c4883e1441782d3d082ab4	56940	1798	3	55	0
+ReplicatedStorage/CharacterIK/Legs.lua	b96166b982b5a0acfc6041de826bedea34b9dc7c	8216	278	0	8	0
+ReplicatedStorage/CharacterIK/Locomotion.lua	96eae29b3eacc7ebfbb0bd4e0089852d4438a2ac	376390	8076	11	52	0
+ReplicatedStorage/CharacterIK/Mantle.lua	ccc9d25a83429ecd0b727c51b15e3a39d8db91ca	68167	2041	1	60	0
+ReplicatedStorage/CharacterIK/Net.lua	7e1601946f2fe494d00a1937215d0805b49d1a9a	1358	65	0	3	0
+ReplicatedStorage/CharacterIK/ReadMe.lua	e7f9a980c0b4dee722aedd790f807fecbdc6071b	109	4	0	0	0
+ReplicatedStorage/CharacterIK/Rep.lua	2d179ff5de79e7b780b75ad3921c4a7b702fb460	20404	797	3	11	0
+ReplicatedStorage/CharacterIK/Rig.lua	8ee36910bf9cac921646773eafab4bcafd591bfc	8867	404	3	11	0
+ReplicatedStorage/CharacterIK/Rigs/Goat.lua	284f730282f1067312f2ff04a20b676cf0b2db92	1564	51	0	0	0
+ReplicatedStorage/CharacterIK/Rigs/GoatFace.lua	103201ce72d570560be431d8197c062ac144ff95	1483	19	0	0	0
+ReplicatedStorage/CharacterIK/Secondary.lua	46e93b3a5f9022964e6e8dd5cefa7921f24be5cc	5756	224	0	4	0
+ReplicatedStorage/CharacterIK/Selector.lua	6005fd039c6ecca4db5e86b4405b9164895893ac	15523	561	1	21	0
+ReplicatedStorage/CharacterIK/Setup.lua	d39493f9cb44b068565bb173865c1a4bfdab348f	15771	489	2	19	0
+ReplicatedStorage/CharacterIK/Shooter.lua	535f1f9e1722420a168a7a4f944d1a3e896c2c9f	51653	1626	5	33	0
+ReplicatedStorage/CharacterIK/Skeleton.lua	f13e7042f99306f6ffc68f882cc941a38130bf0b	4981	207	0	12	0
+ReplicatedStorage/CharacterIK/Space.lua	6a48eda2d4a72ea80d1ffd97c8bc287034e8458c	3824	176	0	12	0
+ReplicatedStorage/CharacterIK/Stance.lua	08f9adfa154fef3a44feaa35b1f48c767a4e539b	93248	2034	5	20	0
+ReplicatedStorage/CharacterIK/Steps.lua	c2f2638472b227396bad92f62923996fab345902	7413	285	1	6	0
+ReplicatedStorage/CharacterIK/ZeroG.lua	ccdccfafba66e2a1a8ab0509fe61e6417c9ae0ee	83934	2095	1	23	0
+ReplicatedStorage/Constants.lua	836da2741b283cfee4d7dfc93789ad2b0b75e0c1	187	8	0	0	0
+ReplicatedStorage/ContainerOK/Frame/TextButton/LocalScript.lua	45955bf37f29d3695269c550b7cb9a808a5325c2	809	24	1	2	0
+ReplicatedStorage/ContainerOKCustom/Frame/TextButton/LocalScript.lua	dd5b34b47d834f53e90f9e713b3f9cd2e7ec732c	1383	48	1	2	0
+ReplicatedStorage/CrateNews.lua	51dbe3993e3153ea1d1e73b469e3208a11bbf35f	2096	93	1	5	0
+ReplicatedStorage/CratePity.lua	8244f2438c6ef79bbcc7c94256222711adc70916	3761	178	0	12	0
+ReplicatedStorage/DamageSim/Damage.lua	ad238347bed73a69ce0ed8ef47e37a81a6ebb8eb	3110	99	0	3	0
+ReplicatedStorage/DamageSim/GuiStub.lua	94fa2e6ca5b67ef926200dd675b66ce94ac24bd6	253	12	0	2	0
+ReplicatedStorage/DamageSim/HitCam.lua	d26b8dd14f494fb4805c94c91b6d14d119b37d31	3407	110	0	8	0
+ReplicatedStorage/DamageSim/HitFX.lua	8ac15fbd05c3f510f37c2c153991ef0cedb5d0ac	4893	136	2	3	0
+ReplicatedStorage/DamageSim/HitFXHE.lua	dbc0d07d02fe83dab6b4ae45a53ec96d664ccb67	4971	139	2	3	0
+ReplicatedStorage/DamageSim/ImpactFXModule.lua	bebb895ac2aeb8a54e30003af618c30a46232baa	9334	258	0	6	0
+ReplicatedStorage/DamageSim/OnHit.lua	0edfb7d513c01a138800748a6cf0fcd52947f6e1	41735	1002	2	16	0
+ReplicatedStorage/DamageSim/OnHitHE.lua	f05a6d46380b69f04eba61a260b1017eb6e2e0a7	13170	385	3	12	0
+ReplicatedStorage/DamageSim/Simulate.lua	ebd8b5cd65368b2f9a9059f995122a87da220fb9	48392	1771	6	70	0
+ReplicatedStorage/DealerRenderer.lua	1e894dc7fd341010b967eddea541bd7859ac8495	21780	595	4	22	0
+ReplicatedStorage/Drones/Normal/Body/lightflashhandler.lua	ef06c14ff12799c580be99f7f6ad5cfbb65ff5ed	655	26	0	1	0
+ReplicatedStorage/FlagModuleScript.lua	4677af0aaeea655b7951bf9c9a7241dcb34d0888	3021	75	0	3	0
+ReplicatedStorage/Focus.lua	1b4692051acd45665d0149d51099e197a8a983be	23501	759	0	15	0
+ReplicatedStorage/FrameListCore.lua	0a5984327510acf37d7f27f6e888ddc074419613	25705	854	4	50	0
+ReplicatedStorage/GarageStats.lua	cccfc7559668012b223d04ce494a8680eee85555	8559	369	1	18	0
+ReplicatedStorage/GunClipCheck.lua	0978968ac539c84f1c9818a8c90b7ca743dbb289	4285	114	0	4	0
+ReplicatedStorage/GunMaskScript.lua	e08b6b9313a55f27acd31de73f2bbac496c8f43f	1010	25	0	2	0
+ReplicatedStorage/GunMaskScript2.lua	d1ce8259d469bf94b44b961276f3f66a20e3efc6	1206	27	0	2	0
+ReplicatedStorage/HalloweenCard.lua	6bd99d53b47134d2b2a407f098ab221f8779baae	64420	2285	2	80	0
+ReplicatedStorage/HalloweenData.lua	e0240eb052854fc0a442736dbd551e36097389c6	12120	410	0	15	0
+ReplicatedStorage/LensFlare.lua	996b83144d304225b9f35b00460484b16c480da4	17299	674	0	25	0
+ReplicatedStorage/LightMode.lua	62f9bfa59d1834625cd6d18c66d841836fa82d7b	197941	7064	1	195	0
+ReplicatedStorage/LightMode/Images.lua	adf3b87b2873b6a07c37b267618d5abe6355b899	8531	266	0	0	0
+ReplicatedStorage/LoadLibrary/RbxGui.lua	2b3d4dc5bd7070b87f2c6ba9ba09480b0fe1c35b	175802	5495	0	256	0
+ReplicatedStorage/Loadouts/Quad Rack - YTA/Details/Missile/allowed.lua	b3fef02b2c79d9a55a6a98367fd081e24332873c	163	4	0	0	0
+ReplicatedStorage/Loadouts/Waco Pylon/Aluminium/Pylon/allowed.lua	a68eb84b1e6db782db9a4ef0c9960d75d4c141c7	440	23	0	0	0
+ReplicatedStorage/LocalFuncs.lua	e40cf4e73a3a093478c4a78a5398dc68776b96da	400	15	0	2	0
+ReplicatedStorage/LowPassFilter.lua	2d112ec5e09a043500975e84e00684f591954dc5	1236	56	0	5	0
+ReplicatedStorage/MaterialButtonFrame/TextButton/LocalScript.lua	099a72b33d9ce0cc491125451ccf47e157f0a3e6	5792	154	1	1	0
+ReplicatedStorage/MaterialButtonFrame2/TextButton/LocalScript.lua	308183034596fc87165b755ad7be3d8a96b6dc8c	5711	155	1	1	0
+ReplicatedStorage/Menu/FrameList/Friends/Frame/AddFriend.lua	c8ab98f17fe2958ac4480d6bf2c158de4a782491	4297	124	0	5	0
+ReplicatedStorage/Menu/FrameList/Friends/Friends.lua	8e9f8e4920e822218fd3bcbe38429800408c895d	2415	64	0	2	0
+ReplicatedStorage/Menu/FrameList/MenuHandler.lua	5aa8cdb4b9907ebec2d93a698cce3a689d242fcb	4106	123	0	8	0
+ReplicatedStorage/Menu/FrameList/Users/Frame/AddUser.lua	409e0a9821028fcbd2a8279f44f03cb8203c067b	4249	125	0	5	0
+ReplicatedStorage/Menu/Menu.lua	59c2bd0abd2f9be40898b38fcdcb4c995d7f9792	3174	83	0	1	0
+ReplicatedStorage/MissionText.lua	cf98d06fc528abe5617c96a7954ed700eebf09eb	2807	113	0	4	0
+ReplicatedStorage/ModuleBanPicker.lua	41bd381859f906060c3652908c8d9f446165f53e	30805	1230	3	41	0
+ReplicatedStorage/ModuleBans.lua	7ed9f5f2ca396f73b8a7c0a4685c7b0476d2ca5b	11184	410	0	17	0
+ReplicatedStorage/ModuleFilter.lua	50bfc6e6eaf21979fb799226fdcad085748e5197	27680	1012	1	45	0
+ReplicatedStorage/ModuleOrigin.lua	eba6bf1224bfcd37161433c1a7901e6f52c0d509	3136	136	0	4	0
+ReplicatedStorage/MouseModule.lua	71a590858eb66fd4914fb43c2caf34d529c3bd9b	2773	95	0	6	0
+ReplicatedStorage/MouseoverModule.lua	132afb4509eb48b852a3c2fc12894208eb22354d	2777	95	0	6	0
+ReplicatedStorage/MouseoverModuleLocal.lua	d9c887ba9df05cb451e0630ed2f973f33c94af03	628	33	0	2	0
+ReplicatedStorage/MultModule.lua	ec396ee7a97d1a83cb376c10f78a3f2a35a51797	27990	856	1	12	0
+ReplicatedStorage/Notification.lua	3e2918c1e0985d3ac85cd21303a7735ffc193a52	17970	491	0	20	0
+ReplicatedStorage/PlaneCockpit/abscache.lua	d0d4bac8760f4b76f2ca14dae4a9c191700a4249	1003	42	0	4	0
+ReplicatedStorage/PlaneCockpit/adi.lua	3845be99ae095bd78a75ea2cf912ab96a072e035	13448	519	2	18	0
+ReplicatedStorage/PlaneCockpit/altmode.lua	dd61b4c21d365d01273d8057d922316c1036c2e6	5643	220	2	13	0
+ReplicatedStorage/PlaneCockpit/callouts.lua	4c68508f4cc58ec34f2bced7cdfb51d183edc297	5259	210	2	9	0
+ReplicatedStorage/PlaneCockpit/ecam.lua	3ca5e6fec623d85a9da51b29a36a0a93f7865902	32709	1190	3	18	0
+ReplicatedStorage/PlaneCockpit/flightdeck.lua	5882eada7ce306e0bca9d061997c43768cdcf479	1225	60	0	6	0
+ReplicatedStorage/PlaneCockpit/hudscale.lua	7a7a75a0bde36cc16aa1f88714cd07f8d241669a	4922	200	1	14	0
+ReplicatedStorage/PlaneCockpit/metar.lua	3199ae0057aff6cc36b694d4a1d8090b14577986	152	7	0	1	0
+ReplicatedStorage/PlaneCockpit/settings.lua	1a1634801f24b98833b0b94d2fbc2b08e4d62659	2131	94	0	8	0
+ReplicatedStorage/PlaneCockpit/spawnedin.lua	2f87e54e71872764439d6a8cf9923abe81f07d8c	226	9	0	1	0
+ReplicatedStorage/PlaneCockpit/startprompt.lua	db4dcc2c36bd097bc49ef1fbc1a51c33b2665e29	158	7	0	1	0
+ReplicatedStorage/PlaneCockpit/uitheme.lua	a89deec8cf93a09213326c8509bb6340b7c5a57e	1433	69	0	3	0
+ReplicatedStorage/PlaneHi.lua	8badf7369ee304b6ef3411e2580d21f3ea429faa	327151	7404	39	74	0
+ReplicatedStorage/PlaneHi/Aero.lua	696cb2df89c7aabce48b2efa3c23ac8a8dbeb775	1859	76	3	4	0
+ReplicatedStorage/PlaneHi/Aero/Body.lua	556d009a7d1da3064b0be236add12a67feb45d8a	17405	633	0	21	0
+ReplicatedStorage/PlaneHi/Aero/Moments.lua	b0f04d00f67392194974890a6e8c8f59811d6036	37031	1240	0	32	0
+ReplicatedStorage/PlaneHi/Aero/Shadow.lua	18ae8b505684af3848daadd8837c4573ef4ca2e0	8151	290	0	16	0
+ReplicatedStorage/PlaneHi/Aero/Wing.lua	86bebfe86e9b79675c96802c947e1eae551a1050	86807	3099	2	140	0
+ReplicatedStorage/PlaneHi/AeroLaws.lua	09b5e88b5d1fc80a694bf4a47f46c481b7717f4d	7185	281	0	17	0
+ReplicatedStorage/PlaneHi/AimController.lua	ec07cc0ac089df302700da44fb5eec906cb91f92	42948	1292	2	17	0
+ReplicatedStorage/PlaneHi/AimLaw.lua	76071a3ba6fcdef4992bf97ea4f4403a0f402d92	62044	1788	4	15	0
+ReplicatedStorage/PlaneHi/AimLaw2.lua	13b7498e34cd64edc9d5b8ba8450b3b3ba2fe3ed	21345	694	0	6	0
+ReplicatedStorage/PlaneHi/AimLite.lua	10083bcfb761c3b4e85b3a88b89817ef34af48f9	18451	597	2	9	0
+ReplicatedStorage/PlaneHi/AircraftSpec.lua	986c1d81ea98025100929a0bee462a622fc6fae3	105815	3477	4	44	0
+ReplicatedStorage/PlaneHi/Autoland.lua	72947c517a36fa508bd37abb4066438297f84e4f	147917	3631	4	55	0
+ReplicatedStorage/PlaneHi/Autopilot.lua	a38259074c5c1c04af6ab30c5ef8ae8b0cc190b6	4549	178	0	14	0
+ReplicatedStorage/PlaneHi/Avionics.lua	80bcde119163ba281638299987b8cb0588f75758	3737	152	0	10	0
+ReplicatedStorage/PlaneHi/Contrails.lua	68cd3530beb0cbc062b40037d1969cebdc94cb22	15313	529	1	16	0
+ReplicatedStorage/PlaneHi/ControlSurfaces.lua	713ce0899004291536380d97a31fff0dea97275a	112256	2956	7	73	0
+ReplicatedStorage/PlaneHi/CoolingSystem.lua	9f0f61126faa6587da85b9567b8559b0d990c33e	1170	55	0	4	0
+ReplicatedStorage/PlaneHi/CrashCam.lua	8c2f55b61c70ac5411e85cc13b2979e0ae6724ab	12694	436	0	17	0
+ReplicatedStorage/PlaneHi/DebugOverlay.lua	4cb25a4cd67ef64bf9fd54c0a54eee7f3e00e56c	16144	624	0	23	0
+ReplicatedStorage/PlaneHi/Engine.lua	6ed38fd78870204754dafca453619d1286e5ae83	28447	1152	2	61	0
+ReplicatedStorage/PlaneHi/ExhaustReport.lua	2b7284f750edb12c707b7c7146582417bc08fc83	2394	118	0	5	0
+ReplicatedStorage/PlaneHi/FlightDebug.lua	ab0ce586e15dd89192e84f49f1f5378afe58519b	255826	6508	3	92	0
+ReplicatedStorage/PlaneHi/FlightMode.lua	ff19c89864f9ab36ee8232a53c3fe0c0b88678ee	1757	76	0	16	0
+ReplicatedStorage/PlaneHi/FuelTanks.lua	af358cf61150b26abb59a792171aff0cf8ce943d	8460	302	0	16	0
+ReplicatedStorage/PlaneHi/Fuselage.lua	da0d608a2ff867841837fef3212494456dea98d3	18064	657	0	25	0
+ReplicatedStorage/PlaneHi/HoverMode.lua	9d798f5db9b37ccfb185cb9e72b11c9514a83602	6961	269	0	13	0
+ReplicatedStorage/PlaneHi/ILS.lua	18699c9b9c7ac6e72a78e5b02efe51de4200e6ce	12467	490	0	22	0
+ReplicatedStorage/PlaneHi/ILSDisplay.lua	323bcc588a6c6e483ed33770e3ea8ea03bdac8c4	17763	719	1	12	0
+ReplicatedStorage/PlaneHi/INDI.lua	aa402c9e46515b0e0431cb30734f25d24b0a6f94	4204	176	0	4	0
+ReplicatedStorage/PlaneHi/JetDrive.lua	fc6f433afe6f70496d3b0c9e051817434186f6cb	14432	483	0	27	0
+ReplicatedStorage/PlaneHi/LandingGear.lua	94f64f22f9bbc988707aa0d7f27ac87a8d626e8e	42771	1043	0	19	0
+ReplicatedStorage/PlaneHi/LandingScore.lua	8f13391c49a5fb8e8d0e713568a4af927c24f8f6	29367	1079	0	38	0
+ReplicatedStorage/PlaneHi/Lighting.lua	8cf298ace14db312e1e586b7fa04ea8c0195f457	6378	259	0	19	0
+ReplicatedStorage/PlaneHi/Lighting/Lighting_ignore.lua	16e015a14db13e27fd658800b4a1a961afafe82b	8158	293	0	18	0
+ReplicatedStorage/PlaneHi/MouseYayPlane.lua	b87dda5b2b914b3bc709c871e79d8bac9022eed6	40123	1266	2	51	0
+ReplicatedStorage/PlaneHi/MouseYayPlane/YokeSystem.lua	81a6c16e591a1c8ba495d7c860d999a8bb892ece	8170	287	0	18	0
+ReplicatedStorage/PlaneHi/NetRep.lua	c75ff51db5d1dba65bb8fc1e74ca188c90f91c2b	18600	711	0	30	0
+ReplicatedStorage/PlaneHi/PerimeterHandler.lua	9ce660e681c6e14c2d5c1c9428aa862cddd9d914	14341	547	1	16	0
+ReplicatedStorage/PlaneHi/PerimeterHandler/PerimeterSystem.lua	8af2ba328d6f35248b76c8e6537519bf8da1a743	3276	165	0	5	0
+ReplicatedStorage/PlaneHi/PropDrive.lua	8ffbdc9729ce5f11e62ce1aae0053fa452e5fa94	27354	904	0	49	0
+ReplicatedStorage/PlaneHi/PropEffects.lua	ff7584d096b011e7b1486ffe3b8f737668562198	1407	48	0	2	0
+ReplicatedStorage/PlaneHi/RatePID.lua	5216f4c83202cc83be2d8bcf185d263fc609a964	2022	88	0	4	0
+ReplicatedStorage/PlaneHi/Sound.lua	cc7cd76b58da81233f3e87005fc41a17624f9483	63781	2233	1	53	0
+ReplicatedStorage/PlaneHi/Stores.lua	9d9bc863c1a1102f3f81ee0bf8a6a6a4d8076e1b	4659	174	0	8	0
+ReplicatedStorage/PlaneHi/SurfaceLoads.lua	1657aa729a6531a58b85809037a6d3a91e1f2a57	6220	227	0	6	0
+ReplicatedStorage/PlaneHi/Surfaces.lua	b99bbb05434b6436a2c7a2796a62374477c856ae	45839	1510	0	33	0
+ReplicatedStorage/PlaneHi/SurgeFX.lua	4cf66c4f1160baa2253bb3732e768ac384de34f6	4698	164	0	5	0
+ReplicatedStorage/PlaneHi/ThrottleQuadrant.lua	7b729a31045afd2121e2404af294b01545739b08	25175	956	0	14	0
+ReplicatedStorage/PlaneHi/Turbulence.lua	ae95eea4ff00ca7baa4cd33f802f895f15c86cf0	9079	261	1	10	0
+ReplicatedStorage/PlaneHi/WindProfile.lua	cfd62cb53339982c56f2692f8439eeccd3646e83	1265	55	0	6	0
+ReplicatedStorage/PlaneHi/WindRegions.lua	1cce507b005fd68cf5830673345ac77cf0de24aa	14503	556	3	21	0
+ReplicatedStorage/PlaneHi/Wings.lua	52d67fbcbffb83308adc3d0ce02f802bd365206f	92524	3354	2	145	0
+ReplicatedStorage/PlaneHi/YokeLaw.lua	a12f93b13da1b5b638fe3e2fa31539225bade1dd	3832	144	1	3	0
+ReplicatedStorage/PlusUltraModule.lua	a22d76b54acc0ee95f67532cce026ed7c91ea66c	3584	135	0	4	0
+ReplicatedStorage/Prompt.lua	590a1234d8d56fec6db889dbcdab87020872434b	66189	2416	0	72	0
+ReplicatedStorage/QBuildPath.lua	d0bc73dae19a8382f18f717a7b80ca150e86b594	18516	609	0	18	0
+ReplicatedStorage/RegionsMS.lua	a9cd2122f137bea3a78580af61ab1c222d343ae9	13000	261	0	1	0
+ReplicatedStorage/RigConversion.lua	74bca9a866c50bbf791a70175df493c69e8fae2d	7920	256	0	28	0
+ReplicatedStorage/RoPID.lua	a451ad6c758a0daf12804c43bd0e34651cc4531a	1809	81	0	5	0
+ReplicatedStorage/RoPID/Util/Tuner.lua	37fe3f592db6949892c6fd4bfea1017060cefed9	1894	69	3	5	0
+ReplicatedStorage/RoPID/Util/Vec2.lua	fb5ff3aa2ca8b28fe7875ca3792e06db72225db2	748	30	1	3	0
+ReplicatedStorage/RoPID/Util/Vec3.lua	d238ef61a1de67a4cfa33daf9d44697352ab3076	784	30	1	3	0
+ReplicatedStorage/SearchModule.lua	c74aca5ab95045c2030a22afb92fc1d437b58daf	6748	270	1	15	0
+ReplicatedStorage/SideskirtModuleScript.lua	3db597f3029ce32a0b46578554e752ba73661b59	2659	72	1	3	0
+ReplicatedStorage/SliderModule.lua	019ae8fc5d1cf9dfa725c0e056ad06b3256d0f60	14441	498	0	26	0
+ReplicatedStorage/SpecialCamo.lua	37edaa58682cecd87a04229126abfcd8a5a6fac6	2518	107	0	6	0
+ReplicatedStorage/SpringModule.lua	bb04da3882d5e49a4191599d359c7789b0713a04	1598	65	0	2	0
+ReplicatedStorage/StatLayout.lua	4101787907a6fd0ee1caa3d8b3cab79a2d3b4a56	116613	3045	1	57	0
+ReplicatedStorage/Storage/Hulls/FV701 FerretL/Hull/LoD/Antenna/AntennaScript.lua	e126f988f0459188d19170e32f58b27d770a2469	280	5	1	0	0
+ReplicatedStorage/Storage/Hulls/Speedster/Hull/LoD/Antenna/AntennaScript.lua	5edbdb9bc606747d6b4c35aa31bafd5d756bb8b7	273	5	1	0	0
+ReplicatedStorage/Storage/Turrets/Battlepass I/Turret/LoD/Level2/Antenna/AntennaScript.lua	a202ea49c8e0317adaef9d237d127f2c9f83a10b	290	5	1	0	0
+ReplicatedStorage/Storage/Turrets/Recon/Turret/LoD/Antenna/AntennaScript.lua	f5fb73b6ffd69bd890ae0d92f73305dc83331003	273	5	1	0	0
+ReplicatedStorage/Storage2/Decors/A10/glaggle.lua	9c08ad22201c8ae7c2a6de9da6f9e6d989697a14	1114	37	1	1	0
+ReplicatedStorage/Storage2/Decors/AC-130/Part/SurfaceGui/ImageLabel/GUIRotation script.lua	879547fc7cbb455ad4ed3d764d4a889e6451b2c2	305	9	0	0	0
+ReplicatedStorage/Storage2/Decors/Antenna/AntennaScript.lua	fd14f6ebc7413aee323a08904679dc76de0c7943	256	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Ballistic Wiggler/AntennaScript.lua	2c4ea3623f4e9dae55b4d378f7750effb4077b19	269	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Ballistic Wiggler/Base/PlayAnimation.lua	ec771efd1349d01080ce29f4ab3a172429d10cd6	549	19	0	1	0
+ReplicatedStorage/Storage2/Decors/Ballistics Dummy/AntennaScript.lua	c229399bf855dc0b1cca74fc5cc461a513fa792e	268	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Blue Flag/AntennaScript.lua	14a3328f171cfe78ab9fc15e5f323ea57f05f2ce	261	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Bocchi the Flag/AntennaScript.lua	25fe9976710acc3ab41d257706d32be40ae9ed4f	267	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Curved TV/tv.lua	3205d44a1ef2437aa55235829bd96b5be7bde6fc	936	41	0	1	0
+ReplicatedStorage/Storage2/Decors/Drone/Body/lightflashhandler.lua	bf8da5e524011dcfb248e22ed4d0a2b819c574ca	663	26	0	1	0
+ReplicatedStorage/Storage2/Decors/Enphoso/glaggle.lua	6fc9d4c90fd2faec150ca835180f28c0d25348ec	1116	37	1	1	0
+ReplicatedStorage/Storage2/Decors/Flashing Light/lightflashhandler.lua	0fa6cd7a9b33259bc4f1879348475c88faff1d60	672	26	0	1	0
+ReplicatedStorage/Storage2/Decors/Fox Tail/AntennaScript.lua	187b1360c48100c36f916836b0f62c78e55a73d1	260	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Friendly Flashing Light/lightflashfriendly.lua	f3e58bb1ff86c71eac21cc5a1eb56eaf0bd6e523	1279	35	0	2	0
+ReplicatedStorage/Storage2/Decors/Googly Eye Left/the goog.lua	ad2c4d414a15f552a49e8f4e0b8773952781805a	1579	48	1	3	0
+ReplicatedStorage/Storage2/Decors/Googly Eye Right/the goog.lua	e691f30ecd045c8c6970ed0b3a7de7dab0dd9850	1580	48	1	3	0
+ReplicatedStorage/Storage2/Decors/Green Flag/AntennaScript.lua	86eedb5e6a1c28dd95f53ff584746601e4b21d05	262	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Hoot Hoot/Base/HornHandler.lua	a32e7b50ab07151ceff510ca58ec56838b6a173d	461	15	0	1	0
+ReplicatedStorage/Storage2/Decors/Luna Engine/LunaEngineMagic.lua	f83c3f2155154bb71d18f4c6d31be83db9a38706	1423	52	0	1	0
+ReplicatedStorage/Storage2/Decors/National Flag/dir/flag_decor.lua	cd07cdbed19d85b9f4af57482077853a82b18d3b	10911	392	0	16	0
+ReplicatedStorage/Storage2/Decors/National Flag/dir/flag_decor/Button/flag_decor_button.lua	18cf25078b6b74108371d05aa289d6f87d295b1b	937	39	0	3	0
+ReplicatedStorage/Storage2/Decors/Radio Set/AntennaScript.lua	fcc8e3c0a11a8dd2e245bb059e16784cf6a8a970	261	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Red Flag/AntennaScript.lua	45e21b957fbe452f423602ec925828e1f892a527	260	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Spinny Light/spinnylight.lua	49b076894aca18985ec457178d4278c4bd86f24b	845	28	0	1	0
+ReplicatedStorage/Storage2/Decors/The Popo/popo.lua	cb3ef9022f58dd5be7447ff5f99df5785259cefd	2040	68	0	0	0
+ReplicatedStorage/Storage2/Decors/Warning Light/Yellow Light/lightflash.lua	048e1ce1f9409edf1444a06218e2c095d0160f39	954	33	0	1	0
+ReplicatedStorage/Storage2/Decors/Wawa pyramid/spinnylight.lua	441f667a11bf0226d8e1fd5c41be1e7ac69a3d6d	845	28	0	1	0
+ReplicatedStorage/Storage2/Decors/Wolf Tail/AntennaScript.lua	5b7058846c9e69f13f405fbd013045781c919dd5	261	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Wolf Tail/Base/PlayAnimation.lua	458a8b58be7eb20db35a860da1b95492c3eb5a72	543	19	0	1	0
+ReplicatedStorage/Storage2/Decors/YIPIEEE Men/AntennaScript.lua	231a300c4d71f39f09c27ebb38f0c90e8d0480b3	263	5	1	0	0
+ReplicatedStorage/Storage2/Decors/Yellow Flag/AntennaScript.lua	4b69aacfec2cfdc54c3a460a2551976f177456a3	263	5	1	0	0
+ReplicatedStorage/Storage2/Decors/cat turret/catTurret.lua	e8304a2d6a832220298796c1ff0a3931b92ba780	1949	65	0	1	0
+ReplicatedStorage/Storage2/Decors/goog/item/decor.lua	6d46f98d593f4cff5e2140fa1a3303d6b4f34043	2805	97	0	2	0
+ReplicatedStorage/Storage2/Decors/tail2/AntennaScript.lua	24e1b34b0c0d06ce2eee3ca290a309423511bdb2	254	5	1	0	0
+ReplicatedStorage/Storage2/Decors/tailversion2/AntennaScript.lua	54809b4205784bd1d07e9f834771c103ee8d8c9e	261	5	1	0	0
+ReplicatedStorage/SuspensionTuning.lua	d1b53154bedf676947193c0012c13be6a1385eaf	5144	165	0	9	0
+ReplicatedStorage/SwapCrateFrame/SwapHandler.lua	a57c8d1e5110332b8472f82e0b52ba2c9a50a4ac	9615	296	2	10	0
+ReplicatedStorage/SyncedPhysicsClock.lua	23d1b429df222912c9ed483832db7047f77e35ad	5162	215	0	11	0
+ReplicatedStorage/TextButtonDecors/Frame/LocalScript.lua	707680d94437c4a3a8c24578ee0eb2e07ef8fb50	2513	62	0	4	0
+ReplicatedStorage/TextButtonDecors2/Frame/LocalScript.lua	fd520b552b6ef293c9f82b15e78f30b3019c81d3	2514	62	0	4	0
+ReplicatedStorage/TextButtonDecors3/Frame/LocalScript.lua	57ba2d170bbeb4d84f8bf1d91c6c96ba467384ee	2514	62	0	4	0
+ReplicatedStorage/TextButtonGuns/ConfirmPurchase/Confirm.lua	7ede2031bd90a3e81ead057832643b90edf1b12c	5421	164	3	8	0
+ReplicatedStorage/TextButtonGuns/ConfirmPurchase/TextButton/InspectGuns.lua	47e69b799c6320fe04ef2fd3ed1d078ed3451124	1163	32	0	1	0
+ReplicatedStorage/TextButtonGuns/Frame/LocalScript.lua	20a1f9a4f45a599e0406e970f13408a0e5a8f46c	3993	105	0	6	0
+ReplicatedStorage/TextButtonGuns2/Frame/LocalScript.lua	0c539cd5d2a86e6d292ab7b9ec50601ec6f9d982	2543	63	0	4	0
+ReplicatedStorage/TextButtonGuns2_/Frame/LocalScript.lua	1ebd193d69612ec308a229dfcd602c7a12748835	2544	63	0	4	0
+ReplicatedStorage/TextButtonHulls/ConfirmPurchase/Confirm.lua	97bbe83f890e60e68ea352e7115005a166bd8743	5425	164	3	8	0
+ReplicatedStorage/TextButtonHulls/ConfirmPurchase/TextButton/InspectHulls.lua	45ddae0c76f6aefdc6458551cfbe26d1f32a3b8e	11831	365	3	10	0
+ReplicatedStorage/TextButtonHulls/Frame/LocalScript.lua	8e2a3c6ed5247ade6bdc28d41ca4aa696436889e	3994	105	0	6	0
+ReplicatedStorage/TextButtonHulls2/Frame/LocalScript.lua	83863947c6ad760f81e216d6ef8127a65554d814	2317	60	0	4	0
+ReplicatedStorage/TextButtonHulls2_/Frame/LocalScript.lua	7d6a080516a751f2e780bea023211a8eec16c6cf	2318	60	0	4	0
+ReplicatedStorage/TextButtonTurrets/ConfirmPurchase/Confirm.lua	77ddba57f38a9defb2140b53773743311c524e1e	5433	164	3	8	0
+ReplicatedStorage/TextButtonTurrets/ConfirmPurchase/TextButton/InspectTurrets.lua	eb7310efe2e0b2bfd2f16d63c6ade1ffbe5adabd	1172	32	0	1	0
+ReplicatedStorage/TextButtonTurrets/Frame/LocalScript.lua	5043d6c9b824b0b1bef1fd876bc8e95e1820feb2	3996	105	0	6	0
+ReplicatedStorage/TextButtonTurrets2/Frame/LocalScript.lua	8223b25fed8c2600d53276ee508201c13acf8c97	2319	60	0	4	0
+ReplicatedStorage/TextButtonTurrets2_/Frame/LocalScript.lua	593904476cb59ec324be2c64bc641833c93515cb	2320	60	0	4	0
+ReplicatedStorage/ToastNotifications.lua	f4bcf6a8c76025f655c21ee9b72b498122919b83	6078	222	0	20	0
+ReplicatedStorage/UnattendedEngine.lua	090d0c5f90a363c47559a90d88f6642eb7eb0416	6189	240	0	11	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/Babadoo.lua	abe7967ee64676a42076aa59a02cd8b5424c360b	27165	709	2	6	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooF.lua	427a0bcafb03b26820521073fb0fbe54378c7068	34567	884	2	8	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooFR.lua	0689c2fa9af52a6344ba914e52478b398d9067af	39789	1032	2	9	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooFRRoller.lua	bff2204f05c640c245464c527a9f27feca96ac03	36249	935	2	9	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooFRRollerTEST2.lua	f2120418c695b70809af1ff2cc1b2ab50f587c24	35936	933	2	9	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooFRoller.lua	e517c61e80a541b9c75db7cddb16f4a1f5aa83c5	33933	877	2	9	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooR.lua	d5b48fe9cba375470267972970748d89ec6df2ea	33932	884	2	8	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooReturnRoller.lua	d9a9294b21d8457ef4291c748e33edf511155e3a	34285	879	2	9	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/BabadooWheels.lua	86ed9ec41092f000f1fef524872408b10d18e482	3955	118	2	2	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/TrackEffects.lua	010932c5bcdc2dffdc467e679479176d57781c28	17093	384	0	3	0
+ReplicatedStorage/VehicleModuleScripts/BabadooFolder/TrackUtils.lua	bc2b2c047546dcefdd75ea6524058776862d9c77	18081	732	1	35	0
+ReplicatedStorage/VehicleModuleScripts/CamShakeGun.lua	3e4624593bd84f475a7079e50d755d16c161652e	1795	68	0	2	0
+ReplicatedStorage/VehicleModuleScripts/ChassisControls.lua	a93f9e8623274dbb9e6482427c46844d983da40c	18112	494	13	8	0
+ReplicatedStorage/VehicleModuleScripts/ChassisControls/Control.lua	02db2878d277346fca84bb36d0497c59686e6180	34144	811	1	13	0
+ReplicatedStorage/VehicleModuleScripts/ChassisControls/Drive.lua	7c7066d195cd0290d2dd46e25dd8a327b4ad7efa	30384	769	0	9	0
+ReplicatedStorage/VehicleModuleScripts/ChassisControls/Extra.lua	431d9696a7fbde62a3046f75d60ac96e50964c56	1872	55	1	3	0
+ReplicatedStorage/VehicleModuleScripts/ChassisControls/Globals.lua	bba3fedd0659a8bf80cd794f830fd74082ae575a	647	22	0	1	0
+ReplicatedStorage/VehicleModuleScripts/ChassisControlsServer_.lua	08b3d1fd54ed006d157ead0b8bd2351b3ffb7fd3	43328	1111	4	16	0
+ReplicatedStorage/VehicleModuleScripts/ChassisSetupLOCAL.lua	d91813c05e4b61e664f0a249891bb6e148dc8f9c	5652	145	0	5	0
+ReplicatedStorage/VehicleModuleScripts/Crew.lua	43564a9480a439ca8ba6f32e84af1ae4fc1a69dd	11448	439	3	21	0
+ReplicatedStorage/VehicleModuleScripts/Crew/funcs.lua	84037f7ae8735c5cf4f14487cd23d4ddbe5e51ac	25860	809	1	28	0
+ReplicatedStorage/VehicleModuleScripts/CrewHud.lua	0e4cfdcf7928f4072eb181eb3b5b254477f030c8	10315	359	2	18	0
+ReplicatedStorage/VehicleModuleScripts/CrewHullSync.lua	afdb20ae1269ae5883d4fcc51d5b3ce92daadb66	38099	1388	0	29	0
+ReplicatedStorage/VehicleModuleScripts/CrewRole.lua	d2afd28d20bb758333d182eb22cb8f5ddc0c2afd	4851	227	0	16	0
+ReplicatedStorage/VehicleModuleScripts/CrewWelds.lua	1f47e434e1d55d64897e412eaa42c21219709f80	15924	621	1	36	0
+ReplicatedStorage/VehicleModuleScripts/Damage.lua	706b260601588574533b057bc9f66f9146eee227	5031	199	2	6	0
+ReplicatedStorage/VehicleModuleScripts/DoorAnimation.lua	26115b8627691cee78934beb81690101d10d18da	17580	689	0	27	0
+ReplicatedStorage/VehicleModuleScripts/FCS/Drone/Compass/CompassHandler.lua	135a7d972f3722a6e6ef30d5414a4795a76a71a0	2120	68	0	3	0
+ReplicatedStorage/VehicleModuleScripts/FCS/FAUX/Centre/RdrFrame/Compass/CompassHandler.lua	9120f429af187f85b0a207d77e44a9ed17721320	2173	70	0	3	0
+ReplicatedStorage/VehicleModuleScripts/FCS/Yoyota/Compass/CompassHandler.lua	5f61fc3d12e0415ed93422632f17d23fa9ca050a	2121	68	0	3	0
+ReplicatedStorage/VehicleModuleScripts/Flare.lua	511d5b2b2f700c52e339b59ef24ee2e6b1fde46f	3162	104	0	4	0
+ReplicatedStorage/VehicleModuleScripts/GravityGun.lua	ce779ed97cbc34dbe47fe308a71c01fbeebd4176	10656	348	0	16	0
+ReplicatedStorage/VehicleModuleScripts/GuiCreator.lua	69b0a878ede92a07acef14096aa89f3c401edd53	546167	15028	8	451	0
+ReplicatedStorage/VehicleModuleScripts/GuidanceHandler.lua	c0d36d7049a160bd9249d994a89d0e1410378887	481	16	0	2	0
+ReplicatedStorage/VehicleModuleScripts/GunControls.lua	4c00735bc42b3eaef39df5fb1f2de47b03f4bd1f	55053	1670	17	57	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/Fire.lua	de79439d66b671d40e037abf74b0d84967f138ad	63280	1332	8	34	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/Fire/IRLock.lua	c7a489d1428b229ae5a3a9aac353283b5f2e607b	617	21	1	1	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/Fire/IRLock_Backup.lua	3945ea93c972b8d7fe5526ae00b1f6052da56d18	48722	1146	1	22	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/Functions.lua	d6a3f973cd410b7a19a405ab9c0d25bcf875aafd	28965	672	4	23	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/Globals.lua	60fbb31039a30d43286f5b7bad80d2dd60ae5137	747	22	0	1	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/ShellEject.lua	e51858ff1c60a9d7b196118c70a4367107531259	9018	259	0	9	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/UI.lua	2a839a25e43a0ca14e3f6eaebc251182d18fee08	6994	145	0	1	0
+ReplicatedStorage/VehicleModuleScripts/GunControls/VisualUpdate.lua	2fe9f1cbbd73da2d6530d73132d617b50bdf76b6	25053	541	1	10	0
+ReplicatedStorage/VehicleModuleScripts/GunSetup.lua	8481f6f46315180f087aaf1ad264ebfffc3e1ddd	1041	39	0	1	0
+ReplicatedStorage/VehicleModuleScripts/GyroAim.lua	bdffd859be3a6ac660ca40360cc382967b348d28	1775	67	0	2	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls.lua	d0f9b0ebeea9cfda9d7fb2cc5725bb9001a7084f	85744	2407	29	85	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/CoreCall.lua	ed1d693c1dc52b54793d19188db2da903025315d	1082	35	0	4	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Extra.lua	dc9e438c7b4391d9948738e50ff5cd56b528faa9	3966	100	1	4	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Fire.lua	a7ee71e804cbce8167f082943e75fe3cb3f22500	39466	900	2	26	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Fire/IRLock.lua	f01fb3491051c752dd253bc91c486a2de83daccf	618	21	1	1	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Functions.lua	e30f2967ee4904111943dedeb83aa6f34ed3e7a9	18437	444	4	16	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Globals.lua	4a7e11c159289d3491757e0bc3f60d8daecc8e2c	1478	49	0	1	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/LWS.lua	fb5ef869753539865c4dfd96c70ee5650672dba9	8133	228	2	8	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/LandingGear.lua	9d4ef619ba4f3e24778833f80f570b51df29c6d4	111582	2929	4	64	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/LandingGear/GearAnimation.lua	07a27489bae03ba689e59a3ebf92125af8335e37	14155	534	0	14	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/LandingGear/GroundSurface.lua	c1677572dcee6aadb07c9a5244cc5962e08e653f	11204	497	0	14	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/LandingGear/SuspensionRig.lua	11d569e5f12378819873cdac5518555043e96e94	52655	1676	0	34	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/LandingGear/replicate.lua	f1f059c411cc2021eed9266019f754892ee93657	1112	36	3	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Lighting.lua	86b1dad54b251a2ee6986eef35f3fc623874b53c	29176	907	0	22	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/MAW.lua	72fa914e0092d650e388a3e69412f3c8f99e28f5	11359	337	2	10	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar.lua	1f852b15bfcbbc931900eda630b06532f28dabec	201	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/Displays/BScope.lua	e74f6ffc6c46a3276a61583c2124970dd5f1121b	233	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/Displays/PPI.lua	89a94d60ca78fa0ea80947158140fabcf4281afe	227	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RCSRadarModule.lua	705a8f295588ee0e034da635671c4b1cd4538e13	231	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarCore.lua	e2afde849fd4261c7f051cfb583db16d844375aa	221	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarDatalink.lua	a14f0bdfdc5cb384cbd8f8070c43ea136971f79d	229	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarDisplay.lua	42deea1886505cdb38112efe0dd3f7c0336aacdf	227	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarEW.lua	2af501b9bd12cfdec67976594aad18621d561b02	217	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarLayout.lua	f88c5e678c9f496de49d37f9d80c88250b4b8a68	225	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarScan.lua	9c81539317a3e52bc89f121388cc32de7c2d0b2c	221	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarTooltip.lua	0f553a9f00f2416732455163fc16e8309a5346b3	227	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Radar/RadarTracking.lua	0c108da6d4b2992699cd0a17f2019fef7e9d1add	229	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/RadarBackup.lua	864276daffdfafadbd40f7a22f054e7c9aa7defb	39061	1029	8	20	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/RadarBackup/RCSRadarModule.lua	7e943543fadd3d051980635b512406ffb6fb76f5	2202	64	0	4	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/RadarBackup/RadarUtils.lua	82f1699f166ef58e54e22cff1e19dd2b78e4db4f	41422	1458	0	47	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/ShellEject.lua	f5e44a9e5f0853ba830bccf95c866e1acec8a175	8996	259	0	9	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/Visual.lua	486003a76393dff2dcb6a0d34a93242e9d4f4d9d	47779	913	1	11	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/VisualUpdate.lua	d9c072392688cf5f4d1e1307d6727cf45b88ee5f	8193	218	1	10	0
+ReplicatedStorage/VehicleModuleScripts/HeliControls/repair_ref.lua	bcd0a6d7cc9d8527267eece443f5a189ac4c41b8	2404	43	0	1	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi.lua	7a6cdab901d625cae7e459ebcb0c3efd6124d75b	67880	1658	24	14	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/AutoFlip.lua	57468d243033d5ae8de1178a62f9bc272a1d25c2	9334	340	0	16	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Avionics.lua	44ed52f2395aacef4813ca1e78fc1b686041f7bb	4348	162	0	10	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/CameraShaker.lua	acc4907a671fcc18e3d57395c02e4d44451cb9be	5069	168	2	12	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/CameraShaker/CameraShakeInstance.lua	0db19db42e7ac33940a15382fbe31dcdf994082b	3746	149	0	13	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/CameraShaker/CameraShakePresets.lua	d011356986748ff1894e8daddb67862e0da17495	2357	76	1	9	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/CameraShaker/ShakeConfig.lua	e5e593bbad424275c5fc7c7d2fe97196789181db	2296	56	0	5	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/CoolingSystem.lua	32e240156e742f806b875c3cac7d3db7f27a9060	1190	55	0	4	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/EffectHandler.lua	b1aa262edca38ead074f99e700f8cb7e4630044b	4237	140	0	6	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Engine.lua	7ac6fd126e5147c3ffa7a259ec8fc21d8b8b5dbe	7290	270	0	17	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/FuelTanks.lua	1648b558307d417b0389c781f9d7081fcdfa807b	4490	190	0	12	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Fuselage.lua	49fde67be542d494dd31743bc9019c89c7e74f79	9687	343	0	17	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/GunnerSight.lua	f5d08d3c4b58003325eb43b216a530bbcebdd7a2	13732	434	0	15	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/HeliCameraShake.lua	1201d26aeb150c1ac63e0f234a2022d3da04e5db	15682	504	1	22	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/HeliInput.lua	e62b2fd2d12d0ea310e7e986b3d2b1b71185e885	18048	639	2	32	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/HeliUI/Bird.lua	046abe705c5994e99c662cd93b9d82cbd6bde722	2310	81	0	2	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/HeliUI/ClimbIndicator.lua	f1d1be279f6a73a8903235eb3b28d83d8009bf42	5974	174	0	7	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/HeliUI/HudLine.lua	7ca54e35b4ccfaa0c570488aa5269a1014a613fe	2013	73	0	7	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/HoverMode.lua	4636c93d643591cf90d946cc07965e240fd331b6	8067	303	0	16	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/InteriorMuffle.lua	53e8f884182ee84e61b8cfe2a26a425f9c59f85a	6142	209	0	8	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/LandingGearBackupWorking.lua	54863c72cb5cdb1bbecb445d9a8f2865d6692a5b	13078	393	0	11	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Lighting.lua	f31d61efa502407b10c97f8565788c529a17932d	4656	191	0	18	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Lighting/Lighting_ignore.lua	0734ff941ee3871b8281146775cba5647aff72cb	8178	293	0	18	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayHeli.lua	1bc49b071b03a191bc22092a9dff9545b4ec7d09	47453	1351	4	61	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayHeli/YokeSystem.lua	92bbd8a99b45692095c70267a499460457eb0c23	6103	201	0	16	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayHeliMobile.lua	a9698db4d2d0808fafbd7bc3c36d4abff4d5b3d3	49975	1391	2	46	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayHeliMobile/YokeSystem.lua	1825bfafa95deb381e0aab5c399a38a5ec2124d9	8807	281	0	18	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayHeliTest.lua	f713c253e8489852dd49bff87f3d0c5920fa438b	24901	744	2	29	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayHeliTest/INDIController.lua	762bf7e1dca491408c697e0cb2dcfdff00814fca	6351	190	0	9	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayHeliTest/YokeSystem.lua	85d7421f389f1a20c7ed01867417c9aeecec84c2	6107	201	0	16	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/MouseYayWT.lua	ce53e03aa47962d1894d4e72edee1d3ee6c2a444	18220	532	0	25	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/PerimeterHandler.lua	b43f97160fa6e2aafec13392112be9e2a4b2d374	14361	547	1	16	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/PerimeterHandler/PerimeterSystem.lua	b1685d65221230738f950591ce1f4ea4d8f1e392	3296	165	0	5	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Rotors.lua	51fede5f5a01a1993caba4170a520abc1336398e	11894	462	0	22	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Rotors/rep.lua	cf059c53e6cacb991fa2e3b07f712e8ac47232aa	4719	162	0	1	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Sound.lua	d58cb3139f77421d6ee52227b378734eacf89ea8	20729	676	0	10	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Tail.lua	b9b2ce16fdd9c61d36d21fddbb44eea48d72ac4a	2969	124	0	5	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/Transmission.lua	534b84c680469722758921561c697e1dcf355929	2266	100	0	5	0
+ReplicatedStorage/VehicleModuleScripts/HeliHi/fx_client/fx_client.lua	5d4034a84e09d7af83a8cf134caffc4356bd7c21	5105	200	0	10	0
+ReplicatedStorage/VehicleModuleScripts/HitCam.lua	f3386a536b06dc77602e4e8bb7fb5b49796c2029	98572	3450	1	75	0
+ReplicatedStorage/VehicleModuleScripts/HitFX.lua	df7a8b70e4fa8bf67bddf0b3fd01daf2442c299a	8350	220	3	5	0
+ReplicatedStorage/VehicleModuleScripts/HitFXHE.lua	e1d1d929782041a88aad4b06d80e29e3ce291ea8	8541	241	3	6	0
+ReplicatedStorage/VehicleModuleScripts/HoverControls.lua	e8aca39afebfbb2d4878673bed907905ca457645	41844	1005	2	11	0
+ReplicatedStorage/VehicleModuleScripts/HoverControls/Pid.lua	fa96b669f3b5896bb7d7b747deceed0d5b461c26	1431	58	0	3	0
+ReplicatedStorage/VehicleModuleScripts/HullSync.lua	df744834130a369c443c16f7032353e57a55bfa9	46998	1780	1	38	0
+ReplicatedStorage/VehicleModuleScripts/HullSyncCodec.lua	56f00ce2f82a43f6fc8ac1753aebd9f19aaf9484	18291	682	0	31	0
+ReplicatedStorage/VehicleModuleScripts/IRModule.lua	422533c2ece2d6926f61719eb6688ac5b1b50f24	4405	139	0	5	0
+ReplicatedStorage/VehicleModuleScripts/ImpactFXModule.lua	75b5c4d30df19552d577fc7c8b06765f705e8c8b	8523	198	0	4	0
+ReplicatedStorage/VehicleModuleScripts/ImpactSoundPool.lua	76f12179ab79b8bc00ad2340eab37b6b08c3ccda	3508	131	0	4	0
+ReplicatedStorage/VehicleModuleScripts/InFlightSeeker.lua	6bd1452d189f87a54425399dc9e35c0a87d66363	19772	690	5	21	0
+ReplicatedStorage/VehicleModuleScripts/InFlightSeeker/Kinds/ARH.lua	f7db355a323113a0fd499937382c76ce894923e0	5699	187	1	6	0
+ReplicatedStorage/VehicleModuleScripts/InFlightSeeker/Kinds/ARM.lua	5253e09f213a906619954f75db0fedf00e67ba35	4107	117	1	6	0
+ReplicatedStorage/VehicleModuleScripts/InFlightSeeker/Kinds/IR.lua	df385c0d4ad889bc2180b87f39807f945854ccda	8535	269	0	5	0
+ReplicatedStorage/VehicleModuleScripts/InFlightSeeker/Kinds/SARH.lua	3cd0a64b04a5e9529a1e624457eaee710e35dbb0	8184	289	1	7	0
+ReplicatedStorage/VehicleModuleScripts/InFlightSeeker/Kinds/TV.lua	6f8dc09e98f690e1f254c36ee79be92be496bb86	5537	178	1	4	0
+ReplicatedStorage/VehicleModuleScripts/InputPriority.lua	9d28c411c5f85fef0e78dfb6b70efc5f1345746a	1098	49	0	4	0
+ReplicatedStorage/VehicleModuleScripts/Inputs.lua	97e4a6cba566e371c6a5f3ecec502d88f135cad1	217148	6200	12	145	0
+ReplicatedStorage/VehicleModuleScripts/Inputs/Moo.lua	76091c0a4a37fde3e845306dae90ad7a7d63b0e0	837	40	0	3	0
+ReplicatedStorage/VehicleModuleScripts/Inputs/SightLines.lua	0a6b11653de1063030b871bef56faa6f6c78b13b	26370	700	0	16	0
+ReplicatedStorage/VehicleModuleScripts/Inputs/SightLinesBackup.lua	cbdaf4cb38b81172c7850a73ac3354f2bd5d12e8	25780	688	0	16	0
+ReplicatedStorage/VehicleModuleScripts/KillcamTrace.lua	2638f7bd18b1582825409f355acbae6d24de849c	10211	422	0	13	0
+ReplicatedStorage/VehicleModuleScripts/MiscMounts.lua	693b5374a23fdbddbaea19ada60b04e84a5ff121	105612	2802	0	46	0
+ReplicatedStorage/VehicleModuleScripts/MobileLayout.lua	d27a6cf0e393dbff29311e7b9583443aeb9744d0	12506	498	0	23	0
+ReplicatedStorage/VehicleModuleScripts/MobileLayoutEditor.lua	ca8868a0a004afea6399dcf72e5d2bd5f6323700	85058	2939	2	95	0
+ReplicatedStorage/VehicleModuleScripts/ModuleHandlerMS.lua	f9fb915d872bbc2fe187be930fb4039dd61348ee	10253	276	0	13	0
+ReplicatedStorage/VehicleModuleScripts/OnHit.lua	598631077cb8731e449d015677a07e38c00821ce	47344	1106	3	20	0
+ReplicatedStorage/VehicleModuleScripts/OnHitHE.lua	48a35a964b4b9078f47fc7673b74290f12cbe8b6	14357	375	4	11	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls.lua	db1d67ea7a1131543f29a02b00c5246c6e366e60	50085	1634	23	59	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/CoreCall.lua	b659e17329c6c8d5dca44160c1f78bf65def1c72	1090	35	0	4	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Extra.lua	80cbecb82f0ceb18366a4aee79d3fea429650ad5	2449	68	1	4	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Fire.lua	bc20f261c21d5d1a6f61541ab50d4a45ad160b3d	38886	880	2	25	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Fire/IRLock.lua	19ad7066cb3b7481aae79eba11764a752bb1b97e	619	21	1	1	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Functions.lua	88fd07be481165094e457ba73a2b40485ecf660d	16864	397	2	16	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Globals.lua	3333f2a6ffda32c5af23b27269a2deaaa0cd4056	1511	50	0	1	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/LWS.lua	902b0530277615ff1d66197d1d2b3573f75cbd0c	8134	228	2	8	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/MAW.lua	cc8ebb5998f1038b6d6cf7ac1d033c8fc8e8c8dc	10617	307	2	8	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Radar.lua	c85b7b706f1496867790f79d55b6d8a489b40b24	202	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Radar/RCSRadarModule.lua	8fc7140c7aa5950c87b14740ca8e1dd4f17e52b4	2197	64	0	4	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Radar/RadarUtils.lua	be9f6b2d7932176332a4d5aa7a4608776fcbd751	41417	1458	0	47	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/ShellEject.lua	429fe11bbdc9833966a550f2655bba62b7e669e6	8997	259	0	9	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/Visual.lua	33fba9fe859b7408d05d18e62650f880c102fff5	48494	933	1	11	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/VisualUpdate.lua	dad8aabe774bd23d48c45019dc628688b2df7e2b	5218	155	1	8	0
+ReplicatedStorage/VehicleModuleScripts/PlaneControls/repair_ref.lua	50a6edeb3d932ef10afc10765af7ed33903cd5db	2817	48	0	1	0
+ReplicatedStorage/VehicleModuleScripts/QhassisV5/Controls.lua	159b85116729ae3766861c32e3b0a6714e40e84f	25776	923	2	21	0
+ReplicatedStorage/VehicleModuleScripts/QhassisV5/Debug.lua	7ae791fabc97a512f83c4cecb2deef2f51ecb74c	34128	972	0	21	0
+ReplicatedStorage/VehicleModuleScripts/QhassisV5/EngineSound.lua	b74d505ffd3393a43880d92c89c4da089a25fd47	10308	361	0	12	0
+ReplicatedStorage/VehicleModuleScripts/QhassisV5/Float.lua	d9ab45e65f1aa9c0d6c350d84973acd867d282d6	11964	352	2	5	0
+ReplicatedStorage/VehicleModuleScripts/QhassisV5/FloatShared.lua	76d6d25252a44b0802e833b4aad55c742bba04f2	4876	155	0	10	0
+ReplicatedStorage/VehicleModuleScripts/QhassisV5/Physics.lua	e6c8c36993d57dd3429519bc0ccdf8264f738c09	318418	6157	2	33	0
+ReplicatedStorage/VehicleModuleScripts/QhassisV5/Suspension.lua	139a7ec02e95b8a139cff1e7cbd67427b2f5e7fa	87917	2856	0	63	0
+ReplicatedStorage/VehicleModuleScripts/RDRModule.lua	63e4fe708f4d27f848419186423382ede77cc254	322	14	0	2	0
+ReplicatedStorage/VehicleModuleScripts/RadarBands.lua	a08ebd6b651bbd1d9fe8b0a0ee3063404f87b7e1	2795	157	0	5	0
+ReplicatedStorage/VehicleModuleScripts/RingHud.lua	520dca0dcf0a797bfb651037b1c7d7a02a1591e7	111532	4043	0	88	0
+ReplicatedStorage/VehicleModuleScripts/SalvoReload.lua	4cfb58bb84b7b5fb225d24fe9464305583bb0b27	10658	443	0	23	0
+ReplicatedStorage/VehicleModuleScripts/SeekerTrack.lua	002f9ed55235a3cbc8e7eecbf3261b1496f5a4a3	40313	1217	6	25	0
+ReplicatedStorage/VehicleModuleScripts/SeekerTrack/Kinds/ARH.lua	26512c6504f6d15ab0286f053b5a1cbd44173bbc	5008	180	1	9	0
+ReplicatedStorage/VehicleModuleScripts/SeekerTrack/Kinds/ARM.lua	3815812230a9f3f759b788d40fe7916c8368912d	4755	158	1	10	0
+ReplicatedStorage/VehicleModuleScripts/SeekerTrack/Kinds/IR.lua	05ed608ef960d5121af493cf20ec078547f41c14	9776	306	0	9	0
+ReplicatedStorage/VehicleModuleScripts/SeekerTrack/Kinds/SARH.lua	93c3ea603b8fffb4fc8e24a3d16c72d86a50cfde	5013	180	1	9	0
+ReplicatedStorage/VehicleModuleScripts/SeekerTrack/Kinds/TV.lua	b1d8c29c557d3b32fd003fa1c6aee091fecfccf1	6670	217	1	7	0
+ReplicatedStorage/VehicleModuleScripts/Smoke.lua	3a625281cae208d576dba00af5cf6e8a87f36223	20779	611	0	23	0
+ReplicatedStorage/VehicleModuleScripts/Trajectory.lua	a060e6eb9b1db166b4477bb7d95d7ae575fde9af	200369	4254	19	44	0
+ReplicatedStorage/VehicleModuleScripts/Trajectory/IR.lua	242feb428b2fed6f1d720b04f21b65c102307edc	190	4	1	0	0
+ReplicatedStorage/VehicleModuleScripts/TrajectoryShared.lua	e59889f98c00e645d54ecae57b7e7e59b5201ca9	66026	2233	0	54	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls.lua	7036ecc69295963ab9f351f803bf42556690f430	336836	6146	22	131	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Battery.lua	392c44982ba2bde9b61f74350ca6d22ee0e1f6ef	3092	97	0	2	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Camera.lua	219c8ba352f5c2e93edc825ec288090fb0877b74	41237	1037	1	19	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/CoreCall.lua	ef75171dd6eb220cee452068a1b17d90e924e38b	1084	35	0	4	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/CrewAim.lua	99a5cceced393f2ba0980b17bf8d9fbc26ec4c6c	10163	321	1	13	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Extra.lua	fc28acb4894995cb6ed4ff6b2f51426b9925d9ce	189679	2911	0	38	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/FCS.lua	9da062a616bd56e476d983e88b76d7cae6da3d94	1077	31	0	1	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Globals.lua	8098fad4e47cfd5da95f9ebb717b2920fe8f3ea5	3366	93	0	3	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/LWS.lua	0e33e908e3182e9c75d8ae59611e33ea0efe6717	8135	228	2	8	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Lighting.lua	c56feb4d3c166ad845b30cbca2342f8499efbc5f	27945	862	0	21	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/MAW.lua	3465faaddfb919d3f65249b92f18367240740472	17014	457	2	8	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/PlaneLock.lua	336eb85bd1f7dcb7d79d9d86aa0d1d2785822328	8110	362	0	7	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar.lua	ab1ecc6216d702b7df0a9ece37d60599d4ba67d5	48476	1354	8	26	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/Displays/BScope.lua	f82a53f1480ee49ab191f3bd0426c628f4550075	36250	1177	7	36	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/Displays/PPI.lua	84d5984b56a1dbc94ef57ff175e17fd16b933bb3	27919	835	7	31	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RCSRadarModule.lua	d14d9a896888e9950ed85a6871dad121240d01ee	2198	64	0	4	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarCore.lua	1453b309484835d4aab63226376108a428d2a352	21114	749	0	45	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarDatalink.lua	e4d313181b30b3f51b81ed203f2081124297bdf1	5490	186	2	7	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarDisplay.lua	3ff4f014690ce919e89c236ef42cd50d42e81af1	19112	628	1	15	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarEW.lua	fbd8e152aa88b71bdbe13f74893be5c6c20150be	9680	324	1	12	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarLayout.lua	e4bb7075750bd226f80c6cc4eccd36f7b8d1eaa9	11667	427	0	19	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarScan.lua	50e8a3754b418974c0b8e2af9b332e5f583d4d1d	19338	702	2	22	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarTooltip.lua	b813d47c3f7bb9e4c2b4fa0a8d41438c161c5271	5093	140	0	6	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Radar/RadarTracking.lua	c27724b02a0c44987b21bc3c4e85cb413f396c71	8318	297	2	8	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Sensor.lua	a05572a3f59c63d5d83b476d4faaa9f6a715b6fb	544	22	3	1	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Sensor/ESM.lua	f339b9d874efc297043d3fd5cb30bdf3f1d3b78a	28494	831	0	21	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Sensor/IRST.lua	95bec7360902090fa9ed10b1b15d63fe555abe7e	21309	717	0	28	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/Sensor/RWR.lua	eb8ce83426fa8976ffc371b3eb9bd6ad2f5807a2	40229	1366	0	33	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/SensorBackup.lua	b386799e4d6da7c59ac820105074cd597ecdcfa3	505	21	2	1	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/SensorBackup/IRST.lua	8ca618adf13dd129393f21d05d933565ab0ed9d4	10970	352	0	11	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/SensorBackup/RWR.lua	5453aa7a06ee6bad670eba83e192a7eeb3ac7d7b	10445	370	0	11	0
+ReplicatedStorage/VehicleModuleScripts/TurretControls/VisualAndControl.lua	daff22febce2337fbf17c2113fbbec77e1c56efa	122532	2499	5	20	0
+ReplicatedStorage/VehicleModuleScripts/TurretSetup.lua	e41f7505d4d0aa197f8c866fa157c278357c6689	8587	309	0	2	0
+ReplicatedStorage/VehicleModuleScripts/Vehicle/VehicleModule.lua	36e8a98f57dfe14c12ac63049a28a6231260ef1d	1049	44	1	5	0
+ReplicatedStorage/VehicleModuleScripts/Vehicle/WheelModule.lua	4971a0f6512eef078443602f651afaca54b95f98	5258	141	0	9	0
+ReplicatedStorage/VehicleModuleScripts/ViewportHud.lua	8b5518e48bd05c90ac5d333d60803cddce64f4c6	25987	1041	1	43	0
+ReplicatedStorage/VehicleModuleScripts/WheeledControls.lua	6af3c8fa127d18cb6959870418898ce1cb0012d6	15343	432	9	8	0
+ReplicatedStorage/VehicleModuleScripts/WheeledControls/Control.lua	0737dbba971f1b8272cc3058e55b0e349873e0da	28299	677	1	12	0
+ReplicatedStorage/VehicleModuleScripts/WheeledControls/Drive.lua	9168745943a3aa8eb33854442a2dcfb8cd611207	26348	654	0	10	0
+ReplicatedStorage/VehicleModuleScripts/WheeledControls/Extra.lua	380f2d5cb26bb80720b5e8b1aaa6d6d72082d0ce	1880	55	1	3	0
+ReplicatedStorage/VehicleModuleScripts/WheeledControls/Globals.lua	b3401fa0aeee2d401798dd07a49cb499dd0497b9	418	15	0	1	0
+ReplicatedStorage/WeatherResources/Modules/Cloud.lua	9a6328c45617ef16141a03e51000438f24ed5c10	901	37	0	1	0
+ReplicatedStorage/WeatherResources/Modules/CreateClouds.lua	5c579f453c299b69f7ad5599c5e4039bf3dfc984	529	16	0	1	0
+ReplicatedStorage/WeatherResources/Modules/GetDescription.lua	dcfe7e852e08aaaa4ae32c833b48951314f566c3	12718	185	0	1	0
+ReplicatedStorage/WeatherResources/Modules/GetWeather.lua	a96cca6c160bd1c1186e57e37b77b14e2d4766b3	3386	146	0	2	0
+ReplicatedStorage/WeatherResources/Modules/Lightning.lua	5f29b3f9c660069720fbb6de17be75d1561e680a	2493	92	0	1	0
+ReplicatedStorage/WeatherResources/Modules/PrecipitationHandlers/Hail.lua	d90d6ac7d10c5593ffc7a9af4f6ed5100f5e7916	32916	1043	0	41	0
+ReplicatedStorage/WeatherResources/Modules/PrecipitationHandlers/Rain.lua	36322bb21281859dd76bf8cf8e0c026aeaac70b0	33061	1043	0	41	0
+ReplicatedStorage/WeatherResources/Modules/PrecipitationHandlers/Snow.lua	f117f3bcf20434d5df4e873f7177ddb64df6611f	32897	1043	0	41	0
+ReplicatedStorage/WeatherResources/Modules/SetLights.lua	3e359340ede90a60c296ebb9aa6285eb8814ecda	1077	38	0	1	0
+ReplicatedStorage/atmos.lua	40e049a3a2f7be309c33b1554636e0b020006da2	6290	255	0	16	0
+ReplicatedStorage/bot_selection.lua	0326feab424f0fb4cf24f5694798d5c77c0b2d38	1782	35	0	0	0
+ReplicatedStorage/changelogpages.lua	f778395e8c512943ac078baf94f7592fcc1899fd	8409	257	0	11	0
+ReplicatedStorage/changelogs.lua	a925991dac50e36a432f981c0ddef3cb810d12c5	19001	463	0	6	0
+ReplicatedStorage/crewtbl.lua	fc2fea41c6c2910d9bda2f4d86a043cf904b39b1	473	29	0	0	0
+ReplicatedStorage/defaultkeybinds.lua	27f9c9c06209d46baf8c55dc5cd6eb669cbccfe7	12503	301	0	0	0
+ReplicatedStorage/defaultkeybinds/sequence.lua	7b0959e5edcfaa7ae16c76f9b35bd16509007fdb	14292	600	0	29	0
+ReplicatedStorage/helimodules.lua	1b883f7adbd8c3c7cbb4bec7c798e9b1cf248015	358	22	0	0	0
+ReplicatedStorage/keycaps.lua	6bbe3c5c34f5f75cc4ec46ff8cc7f5ba7bdc012b	29139	1162	1	51	0
+ReplicatedStorage/mail.lua	7cf1ca577b1feeb4b7be8e7a0321a920b26ebcef	6519	292	0	27	0
+ReplicatedStorage/map_imgs.lua	fa2be3bb1d8f71a118cd43383908fa6899543e49	1403	31	0	0	0
+ReplicatedStorage/material_colors.lua	6ea02c6dbe4f8c4d1feca759a4897f96e29360db	1318	32	0	0	0
+ReplicatedStorage/material_imgs.lua	8fb9c966a0de4d2b78ce35130c47f88eb0685655	1394	32	0	0	0
+ReplicatedStorage/math2.lua	8d9c81da3b475ac1666a403348d37c8c2f1b9a25	1549	44	0	8	0
+ReplicatedStorage/module_tbl.lua	36147ffa4a78942842fba6bd13e3ed6390c318b6	474	29	0	0	0
+ReplicatedStorage/new_placeables/turret/TurretVisual.lua	02ef2bd97b099a6f9589aed0d3fda71c9ecb81be	3229	111	0	2	0
+ReplicatedStorage/placeables/crate/hitbox/visual.lua	682844eb884815939b716640cad81cc9b0f7fda3	1879	60	0	2	0
+ReplicatedStorage/placeables/turret/TurretVisual.lua	aa317fc7bcb987c5b347df471f228e67643ebaad	3225	111	0	2	0
+ReplicatedStorage/plr_limits.lua	f88827ff314abaa14d101f87932c8cc75a176bd0	162	4	0	0	0
+ReplicatedStorage/rarity_colors.lua	b11d51004b5cd1e435164ed272ab65356f13fdbd	2067	53	0	0	0
+ReplicatedStorage/structure_limit.lua	04c38038f6c4307dd3c8977ba9e072ff81fd2f7d	744	18	0	0	0
+ReplicatedStorage/swag.lua	0f5caedf9e6c27aed73ae492dac257a8c102c7ba	259	16	0	0	0
+ReplicatedStorage/units.lua	d3ec654750f788708d04871ff0bd82599a50cb61	8780	386	0	16	0
+ReplicatedStorage/yupdothemake.lua	fbe321b05e6d43d752486ca6b7de4be82c10b499	11169	186	0	1	0
+StarterPlayer/StarterPlayerScripts/ArmourViewer.local 2.lua	6b5be3d72fd2488b35879811330c536d43b29016	63733	1711	9	21	0
+StarterPlayer/StarterPlayerScripts/ArmourViewer.lua	9daa818bdc6fec5afda46da367408f201ad112e5	63721	1711	9	21	0
+StarterPlayer/StarterPlayerScripts/AutoMarquee 2.lua	c4aea311f971ebdc3e0a85c227b4f980887378c6	24935	867	0	35	0
+StarterPlayer/StarterPlayerScripts/AutoMarquee.lua	ea9f1fb7be84a6620637aaaad6743ecdd52cddd9	24930	867	0	35	0
+StarterPlayer/StarterPlayerScripts/AutoMarqueeRunner.local 2.lua	0e3ff177a0f97c3333dcaadb7e4ca1ae70c0bd7b	177	4	1	0	0
+StarterPlayer/StarterPlayerScripts/AutoMarqueeRunner.lua	37c8ceb8949d77ad1fba53731cb060c304b4fd08	166	4	1	0	0
+StarterPlayer/StarterPlayerScripts/AwardFrame.local 2.lua	1fe7cf4e371ee06da469a42df0160fede7485da4	8426	265	0	17	0
+StarterPlayer/StarterPlayerScripts/AwardFrame.lua	19592f268bc5a3c088a1bab22073c6c611147207	8415	265	0	17	0
+StarterPlayer/StarterPlayerScripts/ClickHelpScript.local 2.lua	7a04cd72836db55264eb8c68bcb75de3d91db497	1062	35	0	3	0
+StarterPlayer/StarterPlayerScripts/ClickHelpScript.lua	71549a94916809a4a5adccf12c9b17699e833711	1051	35	0	3	0
+StarterPlayer/StarterPlayerScripts/ConductNotice.local 2.lua	cc88cdfba9c9e560cf0046545d5a5aa9b6152f98	778	23	1	2	0
+StarterPlayer/StarterPlayerScripts/ConductNotice.lua	688ddb4fcb47c60607c05964b40105d7cb633a39	767	23	1	2	0
+StarterPlayer/StarterPlayerScripts/DecorPlacement 2.lua	861ffebe0ed84bac0043660282d808da5cb36394	30775	1172	0	51	0
+StarterPlayer/StarterPlayerScripts/DecorPlacement.lua	e6d59f0c9e5fc699c7b796e6e743f1057c0a96db	30770	1172	0	51	0
+StarterPlayer/StarterPlayerScripts/DeployAnimator.local 2.lua	8ebad8889dc403ecdc63ae161c64b4daba270f42	5469	198	0	8	0
+StarterPlayer/StarterPlayerScripts/DeployAnimator.lua	0044d762974427bdaa5221760ce2ec94428ef925	5458	198	0	8	0
+StarterPlayer/StarterPlayerScripts/DopplerHandler.lua	f36916477a1f8ab285278ddb3522e2524682d424	15743	362	1	13	0
+StarterPlayer/StarterPlayerScripts/DopplerHandler/DopplerModule.lua	15c9163137e4229f8686c6a7e794a0d9fd020af3	854	34	0	2	0
+StarterPlayer/StarterPlayerScripts/EventPools.lua	2a5e05bf17c6de5344f5efb0440c92bca25cfa9d	64440	2441	0	53	0
+StarterPlayer/StarterPlayerScripts/EventsTab.local 2.lua	cf3af9f965e7076f09c657002dd207d46039ef12	28429	918	1	28	0
+StarterPlayer/StarterPlayerScripts/EventsTab.lua	2b06e6ea5304550a4de44f22a6bf9d6c40b7add0	28405	1007	3	35	0
+StarterPlayer/StarterPlayerScripts/Freecam.local 2.lua	4d244bed61e818bedfc382fb6d9a232d01f69cd9	27796	722	0	16	0
+StarterPlayer/StarterPlayerScripts/Freecam_new.local 2.lua	612f5f65232411b2d2886fe1f3fc0fa847d75494	25387	755	0	15	0
+StarterPlayer/StarterPlayerScripts/Freecam_new.lua	8e8f5b33336d05eece598134e7e119861bd45e5e	25376	755	0	15	0
+StarterPlayer/StarterPlayerScripts/GarageConcept.lua	0a71c18b5798e32a3ccc8d420b54e988aa0675ef	19114	756	9	43	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Bridge.lua	05146f36ee47839920514efcee888b176f9100ed	28120	1056	2	68	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Dealer.lua	7bf5fd575f5e92840ff8f211eb4a0a8fafb24137	235158	7011	14	177	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Dialog.lua	c616ca1c89f1fc2bbee989cf6a43f5fdab6b4f64	9901	366	2	14	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Garage.lua	edbc64e054680e55d7fefa3d1ad7ab5ee562f4ed	90009	3026	5	105	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Legacy.lua	b568e7a1113abdf74dda25034722f4ed11e3da3f	6182	249	1	18	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Play.lua	8438881a7a7a597e35ffc82159c269f97f0ddb35	111127	3728	17	182	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Popup.lua	89f1541f74e2330f7c0efb7a4cc654df4b23d2fb	3376	118	2	6	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Silhouette.lua	fae75d1d4483f56153fcf26d98d791bafac42831	5765	209	2	10	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Stage.lua	754bc52d84cfe83eb551fd9cf427d52fb0a65608	5841	193	1	9	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Theme.lua	eca001b6c85af154cc1d06e660d9e6481225f7bb	2606	59	0	0	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/TopBar.lua	74fbc52b109aad450bdac16ccb0830ae978fbd6a	18758	610	3	19	0
+StarterPlayer/StarterPlayerScripts/GarageConcept/Ui.lua	485d259198a2caae58009a8e38776470caa1bff5	8370	331	1	22	0
+StarterPlayer/StarterPlayerScripts/GaragePreviewV5.local 2.lua	94f146adaac87c8c1c79a7511bb49bd672f0a610	8075	260	2	14	0
+StarterPlayer/StarterPlayerScripts/GaragePreviewV5.lua	7b70f9020bef1191dd27b4133fddd4b922cc96c6	8064	260	2	14	0
+StarterPlayer/StarterPlayerScripts/GarageRadarSpin.local 2.lua	3cc856969411bf082459f2097053096a87adeb11	5624	173	1	13	0
+StarterPlayer/StarterPlayerScripts/GarageRadarSpin.lua	1900f8657da3597c1e9dbe5e0a298051353377a3	5613	173	1	13	0
+StarterPlayer/StarterPlayerScripts/GarageSkin.lua	496e5469dddb0ee76076d0270a02fcf976fe9ed5	9440	353	10	17	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Customise.lua	1b2bc3d05002aeee50dd10af7e870fe8d4e6cf69	160523	4564	7	233	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Dealer.lua	4ba1af9270da4f28d4c0800bc7f90b6cf36974ca	12497	421	2	21	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/DecorView.lua	8a04eb2ee48595218b1df7b09f0122e8da3fe070	12589	480	0	18	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Home.lua	624dec7494a5d1681a15f57cc54ce076e07f8ffa	80970	2544	3	118	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Inventory.lua	d178ee2f6b9788ee3101552bfefa174d0d87c89d	9076	361	2	19	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Loadout.lua	62b795f8b5694dfdf038eecc90876ace61954e92	11407	438	2	29	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/LoadoutPanel.lua	f86652b3c40f0612e9c2ceacb5f6d36297c1d79a	30664	1191	2	57	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Menus.lua	b515e890dfeb22a5d85090185c2c7b23c6d86a5e	21585	751	2	43	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/PartCard.lua	6d03c0fcbc7c146ac1b794988b3ed469c5210e05	22007	745	2	28	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Play.lua	78276690cdbd73e1df7697636ec2f61833ed89e9	790	37	1	3	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Skin.lua	2f4a037b39fc49c6dad07fe2a6f89e600eb76928	69458	2642	1	158	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Tabs.lua	396935c68205fd29273e9afac2782448317e32ce	5428	212	2	18	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Theme.lua	7c3e2ef3f37b3591d2e088ad2c090a42b4cc48d8	2174	63	0	0	0
+StarterPlayer/StarterPlayerScripts/GarageSkin/Topbar.lua	e274dc13d82392e908ffbaee31c49680caf6a6e2	57445	1797	2	64	0
+StarterPlayer/StarterPlayerScripts/Ghost.local 2.lua	b04309c3a264fb488e89eb9cf053991f81c76b09	4020	169	0	9	0
+StarterPlayer/StarterPlayerScripts/Ghost.lua	e70d7df21547124b16c67996f34118511680f2e5	4009	169	0	9	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2.lua	7e8738c14bf0f68d0c649e9a23c9a83868afcb5b	638	12	3	0	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindLines.lua	42fa6b71adc09942585ad754bf1227772a61e763	4324	135	0	4	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake.lua	8d2eced8b99f333bb46ce4e5989d6a9e80e6c566	8062	262	2	14	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake/Octree.lua	415ba3376f21d2420c35a050841bc57dad6c35d3	7442	293	2	9	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake/Octree/OctreeNode.lua	ad161e0442c2d441139439935abab4ef7933fd21	5272	195	0	8	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake/Octree/OctreeRegionUtils.lua	03b1d0990cc6ed5094abbe78398ae839eca5cce9	1960	65	0	1	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake/Settings.lua	3e5831b4fba85b0f12b586a35bf98fc3f923124d	2157	48	0	5	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake2.lua	74e3d9bc0ddd419709008a10800691cfe5fa025e	8068	262	2	14	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake2/Octree.lua	ac10b035a9bc6e36f073e1afadf6ac947f440944	7443	293	2	9	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake2/Octree/OctreeNode.lua	9737e0a64702fea9923044b5db58e6a53afc8ac5	5273	195	0	8	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake2/Octree/OctreeRegionUtils.lua	a80135d6ab77141affbc852a9b0ca72b4287abfd	1961	65	0	1	0
+StarterPlayer/StarterPlayerScripts/GraphicsHandler2/WindShake2/Settings.lua	d053c47a58d1ab6e0f0cb684e73bd1565206098b	2158	48	0	5	0
+StarterPlayer/StarterPlayerScripts/GunClipWarning.local 2.lua	b56916baefc204c060b4ab777e89a39ff3d773ad	1736	54	2	1	0
+StarterPlayer/StarterPlayerScripts/GunClipWarning.lua	14045cdbe59b353656cf5990d83ba5fa4ade0c2d	1725	54	2	1	0
+StarterPlayer/StarterPlayerScripts/HalloweenButton.local 2.lua	5fa0542109b843fc5da0eee634d9aaaef3abb6d2	1923	69	1	3	0
+StarterPlayer/StarterPlayerScripts/HalloweenButton.lua	65064efef09fa24596b0d4d0079211a474cd5a78	1912	69	1	3	0
+StarterPlayer/StarterPlayerScripts/Impulse.local 2.lua	1a609e4f2c7391312f0b83d8817c212f14718dd8	2123	80	0	4	0
+StarterPlayer/StarterPlayerScripts/Impulse.lua	e54c9c534d9608032938fb99bd0cd57c15c62aa7	2112	80	0	4	0
+StarterPlayer/StarterPlayerScripts/InstrumentDisplays.local 2.lua	d15fedde5c897d1d8bed95fd2155a186437909cf	39787	1162	0	31	0
+StarterPlayer/StarterPlayerScripts/InstrumentDisplays.lua	95247a729286e74af8d2996a54e39092d871c9af	39776	1162	0	31	0
+StarterPlayer/StarterPlayerScripts/JoinFailedNotify.local 2.lua	bed42609fa43f4f4e62babd5d769bb021ed815f1	822	20	1	1	0
+StarterPlayer/StarterPlayerScripts/JoinFailedNotify.lua	0f895befc64e0e39f5546afc24a34cac9f7dd55f	811	20	1	1	0
+StarterPlayer/StarterPlayerScripts/KINETIC SCULP.local 2.lua	aca560e946ab366c0df2fa6dd07a494befc7ba82	2292	63	0	4	0
+StarterPlayer/StarterPlayerScripts/KINETIC SCULP.lua	c896f08217dc8a58177cd7bd40e9134068bc88c9	2284	63	0	4	0
+StarterPlayer/StarterPlayerScripts/LensFlareTest.local 2.lua	adf324c6ef8eb844fb4b5c944820336078971d50	1020	34	1	2	0
+StarterPlayer/StarterPlayerScripts/LensFlareTest.lua	eaba48f9d5d23289008e07508f3e11be3a7a759d	1009	34	1	2	0
+StarterPlayer/StarterPlayerScripts/LightMode.local 2.lua	bc83d2b2bd8a5caadc9752ad620c1fe30ac7cc2b	2909	93	1	3	0
+StarterPlayer/StarterPlayerScripts/LightMode.lua	95f0fb0bfe667534fcdc52fc4cd8cf82900ccfed	2898	93	1	3	0
+StarterPlayer/StarterPlayerScripts/LoadContent.local 2.lua	cce16780c89183d04a8cb587307a15b1f751dbbc	52	1	0	0	0
+StarterPlayer/StarterPlayerScripts/LoadContent.lua	6db3b26fd675e8471a04e86f1cf6183e8fa2cd9b	43	1	0	0	0
+StarterPlayer/StarterPlayerScripts/LoadoutFocus.lua	ba350388d9d637e5dbc16c06082e9dbf362422f1	17941	585	0	17	0
+StarterPlayer/StarterPlayerScripts/LoadoutStats.lua	5652970e615d6d376c065352c63244e9ac359b88	52846	2059	0	58	0
+StarterPlayer/StarterPlayerScripts/MessageScript.local 2.lua	b37b21bbee21dfdcbe6973160681f5b6b3edbdce	2514	78	2	3	0
+StarterPlayer/StarterPlayerScripts/MessageScript.lua	4085c90cf37c94981fb13a267b33581f114c31a7	2503	78	2	3	0
+StarterPlayer/StarterPlayerScripts/MiscMountDriver.lua	816e1b3a0c0be057d162c3af075d716cb2d62039	241	4	1	0	0
+StarterPlayer/StarterPlayerScripts/MovingDecorHandler.local 2.lua	84f68460cd7804b59ef398984839f702582b88ef	2376	102	1	3	0
+StarterPlayer/StarterPlayerScripts/MovingDecorHandler.lua	7da940af95a49aafa84995ff5736411acafddb14	17519	661	4	24	0
+StarterPlayer/StarterPlayerScripts/OnFoot.local 2.lua	545b51fad11ed097fe99e3cc8df64261550f2202	66482	2039	0	74	0
+StarterPlayer/StarterPlayerScripts/OnFoot.lua	2eae12e0c6acad88ac080378ae505d9cc33aaba0	66471	2039	0	74	0
+StarterPlayer/StarterPlayerScripts/OnFootATGM.local 2.lua	2be0414c6000fac17efbb565c159ab573f934133	15030	457	0	18	0
+StarterPlayer/StarterPlayerScripts/OnFootATGM.lua	9de12aacb17d2f282da081194d22ff502ad7e0cb	15019	457	0	18	0
+StarterPlayer/StarterPlayerScripts/PlaneCockpit.local 2.lua	f2fffbaf1f0ef1c0051006ad4e0751b9cf6c62e7	55038	1865	12	42	0
+StarterPlayer/StarterPlayerScripts/PlaneCockpit.lua	35c67d41b01c742fb30bc3640f67d34b2c67c9d2	55027	1865	12	42	0
+StarterPlayer/StarterPlayerScripts/PrecipManager.local 2.lua	82837f50b97c8a5faecc3c4a55fa2ba2f82d3e1c	8871	303	6	8	0
+StarterPlayer/StarterPlayerScripts/PrecipManager.lua	abeb4fc8fbffca1aa55d9246ce25bc543296888d	8861	303	6	8	0
+StarterPlayer/StarterPlayerScripts/PromptFit.local 2.lua	68d994f8d47560d36b758eda83b8ad42bdc4d843	6819	266	0	12	0
+StarterPlayer/StarterPlayerScripts/PromptFit.lua	a56791a2064985afdb0b81c4e832c31150c96356	6809	266	0	12	0
+StarterPlayer/StarterPlayerScripts/QMessage.local 2.lua	21eb67a5123bbe5de408c6c75c549f9ae1b13d60	892	23	1	2	0
+StarterPlayer/StarterPlayerScripts/QMessage.lua	b1dee4da074384d5babbf551e71d64f3a1a25ba1	12747	442	1	13	0
+StarterPlayer/StarterPlayerScripts/QOLOPWEATHERLOCAL.local 2.lua	006950f9365ba40ffd9de895081354986692dcb1	348	10	0	0	0
+StarterPlayer/StarterPlayerScripts/QOLOPWEATHERLOCAL.lua	7af2a18878d274b96a917481d039f1f43d3c1e01	337	10	0	0	0
+StarterPlayer/StarterPlayerScripts/QuidGift.local 2.lua	c94c1a2b5fff94236dc1ebc9d889c9e38d78b2bc	863	27	1	2	0
+StarterPlayer/StarterPlayerScripts/QuidGift.lua	58d15aec6ec1f44d2e24604aeaaf318f743eb87c	852	27	1	2	0
+StarterPlayer/StarterPlayerScripts/RadarSpinner.local 2.lua	ec712e14c5496f623f658f9094a835a71e66f139	19357	501	0	14	0
+StarterPlayer/StarterPlayerScripts/RadarSpinner.lua	fa86ae3680c5593e6c6f6d018f19139bae12b84f	19346	501	0	14	0
+StarterPlayer/StarterPlayerScripts/RadioStuff.local 2.lua	f32da7f7dde3c3a7cef8fcd4e5be0ee68e455862	317	10	0	1	0
+StarterPlayer/StarterPlayerScripts/RadioStuff.lua	fbd3a16860164052312fff18dd40a888976383ae	306	10	0	1	0
+StarterPlayer/StarterPlayerScripts/SlotTransfer.lua	3700db6b9dad6c88a67e2c43ee9218a4267ba72d	54028	2063	3	83	0
+StarterPlayer/StarterPlayerScripts/SlotTransfer/Cards.lua	d092549ad10a6b0cccbe5c64f7340c7baf6b482c	13080	483	1	18	0
+StarterPlayer/StarterPlayerScripts/SlotTransfer/Overlay.lua	a6d232605690b892e69ffe7870b7c948cb58341e	33357	1366	1	47	0
+StarterPlayer/StarterPlayerScripts/SpecialCamoRunner.local 2.lua	e609b132f5388d4b4db5dad0034665ed83b36844	2487	98	1	6	0
+StarterPlayer/StarterPlayerScripts/SpecialCamoRunner.lua	369545f03538fbe52a12067b58459b71be7ef884	2476	98	1	6	0
+StarterPlayer/StarterPlayerScripts/StructureHealthBars.local 2.lua	9f3fe8115a499704f6c91885a311106958f86407	5255	216	0	14	0
+StarterPlayer/StarterPlayerScripts/StructureHealthBars.lua	b52376ed6013b8fc992286711805bcbff95f4c59	5244	216	0	14	0
+StarterPlayer/StarterPlayerScripts/Touch.local 2.lua	ba43827f443f55eb22dc5c3e55387a75018a8dcf	9356	360	1	17	0
+StarterPlayer/StarterPlayerScripts/Touch.lua	752df33de65d08b863ae1720834aca7efeea0905	9345	360	1	17	0
+StarterPlayer/StarterPlayerScripts/Track.local 2.lua	2a414382cb257b64e638a621f9bed244d8de124f	3954	126	8	3	0
+StarterPlayer/StarterPlayerScripts/Track.lua	16f8aebaa2a69ab34553a1ffd1ea37d2f19d88a9	3943	126	8	3	0
+StarterPlayer/StarterPlayerScripts/WheelExtra.local 2.lua	69695dcb4dc10cf38670daddf2c2000bb5a8b789	3129	100	0	4	0
+StarterPlayer/StarterPlayerScripts/WheelExtra.lua	962ea22b9ec728e5d89e390398d0ed941de99261	3118	100	0	4	0
+StarterPlayer/StarterPlayerScripts/distboardzone.local 2.lua	ae5668cf44b35bc100cb28d642d4479c47ca97c1	2735	106	0	5	0
+StarterPlayer/StarterPlayerScripts/distboardzone.lua	2404432a0f4a1526a4792e6db29284d4066fe0cc	2724	106	0	5	0
+StarterPlayer/StarterPlayerScripts/heli_suspension_client.local 2.lua	cba18b3e38f932d1b57d172ac2cdaecf257af8cc	2631	85	2	3	0
+StarterPlayer/StarterPlayerScripts/heli_suspension_client.lua	15565419065bba0c520479dfbfd504daff73b103	2620	85	2	3	0
+StarterPlayer/StarterPlayerScripts/heliloadoutgarage.local 2.lua	e6ffcdec3f11d0f7af1f48407bd04d2b0372fab9	96198	3402	1	125	0
+StarterPlayer/StarterPlayerScripts/heliloadoutgarage.lua	4b0dcf24c5491315ad97146ddab6079613c6af00	106996	3765	1	138	0
+StarterPlayer/StarterPlayerScripts/invite_client.local 2.lua	4a39adde73537357b9aaa3abd64d274b792b4384	12215	455	1	20	0
+StarterPlayer/StarterPlayerScripts/invite_client.lua	e3ed939903d846e6bacf32e50ffd9c2b994f6364	12204	455	1	20	0
+StarterPlayer/StarterPlayerScripts/killfeedscript.local 2.lua	30cbae89105b5cab36ac19d03c539249d897d388	4590	136	0	4	0
+StarterPlayer/StarterPlayerScripts/killfeedscript.lua	67b4d828da6dbd28e993c8990994300f2ee6b897	4579	136	0	4	0
+StarterPlayer/StarterPlayerScripts/planerep.local 2.lua	65be897e7e6319ccc292b3832c9de6d4e05be2a1	24893	849	7	30	0
+StarterPlayer/StarterPlayerScripts/planerep.lua	7d99677c2cead4ce3fab6e6815b1f6745a41164b	27605	945	7	36	0
+StarterPlayer/StarterPlayerScripts/qualitycontrol.local 2.lua	7d10420826a63c5c281bcbebd425f95138f307ae	5856	212	0	1	0
+StarterPlayer/StarterPlayerScripts/qualitycontrol.lua	6837daf5b0283f8c435edc1704e6a3ec6ab50020	5845	212	0	1	0
+StarterPlayer/StarterPlayerScripts/replicateAP.local 2.lua	313c313107f1f14eca47e4110e2ad01010a75613	8476	223	4	6	0
+StarterPlayer/StarterPlayerScripts/replicateAP.lua	b690004e5b7ad57771477320e80c2f56cf44e6b9	8465	223	4	6	0
+StarterPlayer/StarterPlayerScripts/replicateATGMPos.local 2.lua	6e1ddd4c88ee80d28646b8b54510732940ba7200	80658	1903	5	28	0
+StarterPlayer/StarterPlayerScripts/replicateATGMPos.lua	3ec3e754a22e130a0fe18a16c59f40d57005ba79	80647	1903	5	28	0
+StarterPlayer/StarterPlayerScripts/replicateAmmoExp.local 2.lua	764df653d8af187d7c18884590c76bd4cb1e6e2d	4609	106	1	3	0
+StarterPlayer/StarterPlayerScripts/replicateAmmoExp.lua	b719a9426fd8bb70690a47da2a49aa08357688a6	4598	106	1	3	0
+StarterPlayer/StarterPlayerScripts/replicateChassis.local 2.lua	0eddbfc07657d499d0435aec85bf59e349851734	4126	132	0	3	0
+StarterPlayer/StarterPlayerScripts/replicateChassis.lua	4b2c838ac304a6a0d4ac6e2f29bbc8c458e7f1cc	4115	132	0	3	0
+StarterPlayer/StarterPlayerScripts/replicateGunFX.local 2.lua	27d41f1b64efd0a5deb98503b47ceee2f56f5a8c	12836	352	1	9	0
+StarterPlayer/StarterPlayerScripts/replicateGunFX.lua	19a807dcb5355f983d2179ed8cf07977e0b2d38c	12825	352	1	9	0
+StarterPlayer/StarterPlayerScripts/replicateHE.local 2.lua	3571ee4f35af8c3f7ca29747817e79695dd20888	6401	185	4	6	0
+StarterPlayer/StarterPlayerScripts/replicateHE.lua	164f058b89ba6a684b9b701fb893206271bda804	6390	185	4	6	0
+StarterPlayer/StarterPlayerScripts/replicateShellPos.local 2.lua	ce1a66c0fa7a51d5fee87bc61ea9a966bf1fb736	18848	461	1	15	0
+StarterPlayer/StarterPlayerScripts/replicateShellPos.lua	16378464056b4bfc68ff38b76c8239f7766f4dcf	18837	461	1	15	0
+StarterPlayer/StarterPlayerScripts/replicateWheels.local 2.lua	30c67060f5adf0954a6ba253217fd3f99b2d8240	25384	791	2	16	0
+StarterPlayer/StarterPlayerScripts/replicateWheels.lua	f1927207f413ab340c825620e2f6bc6217b5257c	25373	791	2	16	0
+StarterPlayer/StarterPlayerScripts/scale.local 2.lua	00e650e2a81aa0582d4c0646de8a9f35e2ac718a	8832	344	0	14	0
+StarterPlayer/StarterPlayerScripts/scale.lua	5e9d6d2b98b7aaca7a496a13daa574e01ee4e30e	8822	344	0	14	0
+StarterPlayer/StarterPlayerScripts/set_sounds.local 2.lua	31d5b4eddd29b62e848a26517f94bda68ee4c4c0	1204	56	0	3	0
+StarterPlayer/StarterPlayerScripts/set_sounds.lua	dace9ea3ec6f0d8b4209a14a3461b93b79d81dff	1193	56	0	3	0
+StarterPlayer/StarterPlayerScripts/set_theme.local 2.lua	e024de6c4d6ed4d58b962d89769930f4ab1d3251	712	21	0	1	0
+StarterPlayer/StarterPlayerScripts/set_theme.lua	7aed5d255311ccbeeddafffb00243f1af8b9e86e	701	21	0	1	0
+StarterPlayer/StarterPlayerScripts/testdriveclient.lua	5a9dcc3a243034fa26612725fb24c476d2724d38	28493	1136	3	29	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/AirController.lua	adb3d572ce6160ec4a75788be5348f1d1eef6034	2159	60	5	0	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/BotCountermeasures.lua	ad18b236de893f7a85d4da4a8e4c065c2d2738b2	13431	530	0	26	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/FreecamNormal/CameraShaker.lua	8ba1fa717bedf25c274b5e82e58205432e77ea24	5088	168	2	12	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/FreecamNormal/CameraShaker/CameraShakeInstance.lua	1bef587c35f3ebc89230315c82b89ce708e52437	3765	149	0	13	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/FreecamNormal/CameraShaker/CameraShakePresets.lua	0546c18c5e26ff7d9265da8c53b767bf3c0f9e95	2376	76	1	9	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/FreecamNormal/CameraShaker/ShakeConfig.lua	a940c13687f03ea69f8ec6f1317bf6f9b6c1c09c	2315	56	0	5	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/FreecamNormal/FreecamModeModule.lua	df867f6443254f9f5683afd88047e2f500020a3c	50	1	0	0	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/PlaneController.lua	e47a4c2010f0e2d3f833cb8806ba7ebda126dae4	1880	53	3	0	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/SuspensionTunerGui.lua	74cc22ffd020c3f122fac17d2dddc9a482e06722	45821	1371	2	58	0
+StarterPlayer/StarterPlayerScripts/testdriveclient/VehicleController.lua	0f9656948ba0a16ee6a1c4cf85138d5283177cea	22418	657	22	24	0
+StarterPlayer/StarterPlayerScripts/timetrialclient.local 2.lua	a1a82b4541c9143305bc510c5cbb4ced65a45501	12627	483	0	20	0
+StarterPlayer/StarterPlayerScripts/timetrialclient.lua	8a268b17510d36b3cbdaf8783e13ce6ca144d496	12616	483	0	20	0
+StarterPlayer/StarterPlayerScripts/yookSink.local 2.lua	5f87ac2beecaa8b6e829bd8cbc8790980b674565	224	5	0	1	0
+StarterPlayer/StarterPlayerScripts/yookSink.lua	f074829711b96b3e14255f02a78841e71348b342	213	5	0	1	0
+Workspace/Garage/Assets/Structures/changelogs/Board/ClickDetector/changelogs.lua	050eed242a98ca86b4751762167d823c244919ef	1063	32	0	2	0
+Workspace/Garage/Assets/Structures/changelogs/Board/ProximityPrompt/changelogsprompt.lua	bc9b3c64ff16eaae26d77c8c7bca4e0bbf96e2b0	1071	35	0	1	0
+Workspace/Garage/Assets/Structures/changelogs/Board/SurfaceGui/previewclient.lua	42dcf48a948fe0a49ad2dad2d29f339363666ea9	1375	46	2	1	0
+Workspace/Garage/Assets/Structures/changelogs/Board/attention/attentionclient.lua	6b22ae48d0eed23bace15f6383b76480dfc487c3	1120	34	1	1	0
+Workspace/Gunner/Config/Consequences.lua	64dea91779127ca2917608aebf0b5ca169abace0	3771	134	0	7	0
+Workspace/SUN/upd.lua	c3f2fbd989d666adf130a4878f525f4930be77bc	733	13	0	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/CamShakeGun.lua	d6d814d08b701fe589166fff1604a526794534ac	1829	68	0	2	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GravityGun.lua	af0fab441ea2db42c4bee40dae02b4a3a6901588	10690	348	0	16	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls.lua	053f2c39150a8adbba00aca29fcc4b7c45d3cfd2	55087	1670	17	57	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/Fire.lua	bdbb7c0927190a6e658bca99cf69a104b0b0c57f	63313	1332	8	34	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/Fire/IRLock.lua	af25acebf33046521b8803ff373af24c7b709346	651	21	1	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/Fire/IRLock_Backup.lua	49c5e86ba176e56b6752d012bdd746f90e2b0b8e	48755	1146	1	22	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/Functions.lua	eb68d788045a6f97522ad15baefa80ee4563fd8d	28999	672	4	23	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/Globals.lua	839f51daaf429a8a2196f8dfa24df0e4ce2afa09	781	22	0	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/ShellEject.lua	888588e74424a854b70651d3e13167a8a79ff703	9052	259	0	9	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/UI.lua	2d5b1c119bd2f5580e22f170d67a8bbb7f0dd391	7028	145	0	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunControls/VisualUpdate.lua	4ac543cbd42f4b12267d3b262e037546d010ebc8	25087	541	1	10	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Gun/155mm XM297E2/Config/GunSetup.lua	14077175dec5976c7b8c4c955c8ce3c3aede97af	1075	39	0	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Hull/AFG MK 2/Config/ChassisControls.lua	76328b11d8485266cd6a37b410ccc329a5bd83f8	18142	494	13	8	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Hull/AFG MK 2/Config/ChassisControls/Control.lua	ca874a65cc13b7be7f8b4638d98184ba63bbae5c	34174	811	1	13	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Hull/AFG MK 2/Config/ChassisControls/Drive.lua	44d28763bb4f9865bca040350ee82f9dc54ce844	30414	769	0	9	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Hull/AFG MK 2/Config/ChassisControls/Extra.lua	98a769cec22e9c6b5b638848d3dc97f740974a14	1902	55	1	3	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Hull/AFG MK 2/Config/ChassisControls/Globals.lua	77d7db23528c2eec27d628e3522cc08f58345b84	677	22	0	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Hull/AFG MK 2/Config/ChassisControlsServer_.lua	c21d088d32ba8a3688fee4b1f5be9709feb09663	43358	1111	4	16	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Hull/AFG MK 2/Config/ChassisSetupLOCAL.lua	b48bfe7c27ef7f655d13a0d5c7f5581148530cf8	5681	145	0	5	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls.lua	8d104c7782d60aed3b41e9aaa8803a742eb13453	336868	6146	22	131	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Battery.lua	74fb759f926aca860253e63564ccfed34cce856b	3124	97	0	2	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Camera.lua	74578b595847a444f255a08a7fc7cae36349ccc7	41268	1037	1	19	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/CoreCall.lua	9d6d35d27d755b12a3bf1c5f32f9d7897461c152	1116	35	0	4	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/CrewAim.lua	ff6646982aa3e413234a5ed89ab7bd0c92a71edc	10195	321	1	13	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Extra.lua	f9dc7f8d78b12c7db8a3cf840c6ec4528fbf15ec	189711	2911	0	38	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/FCS.lua	8a6fc49d59f6c85655a0dfd35f2a87c9191138ec	1109	31	0	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Globals.lua	ea2d44ff564367148dfd0805317121c7e104c806	3398	93	0	3	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/LWS.lua	ef8a64640016597e8802258349a8f527368a404c	8167	228	2	8	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Lighting.lua	47373858242422a76bf613a87fba90b71c8d585b	27978	862	0	21	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/MAW.lua	ea92e4992ac166a491f4b097fec0d4d3ffd6ccc3	17046	457	2	8	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/PlaneLock.lua	7cc3078072b9df2d9c193c341a350853d902636c	8142	362	0	7	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar.lua	202b0c3b39ad9d049933ecefa9283d4944d17514	48508	1354	8	26	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/Displays/BScope.lua	94e94009150854abf8bf32d4779c879a9dc3a8f8	36282	1177	7	36	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/Displays/PPI.lua	2511cfecd134c0e708a6cc5da2a32c9bfea63f3f	27951	835	7	31	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RCSRadarModule.lua	1adf21b39ca1dfc70ee9992265dd4b3ff1086e46	2230	64	0	4	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarCore.lua	35e7890eaa4be55e83e265f6e5875f785593f187	21146	749	0	45	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarDatalink.lua	4990e4792a8bad5afd667e8cace51970afc98d29	5522	186	2	7	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarDisplay.lua	0809786289f635901860b9b16528ccc7171c61b7	19144	628	1	15	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarEW.lua	f5e04d3097e97db67571290695a45f9936931934	9712	324	1	12	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarLayout.lua	ed255b255980e8415d256d8bde29c99e0360ee4c	11699	427	0	19	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarScan.lua	d8bc6156fb7ec83ead0361330c67daf60baac292	19370	702	2	22	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarTooltip.lua	091e457888377fa69bc7e9437c3016969cba318f	5125	140	0	6	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Radar/RadarTracking.lua	d9ee181dfeed977ed5e39aa44067383933a45630	8350	297	2	8	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Sensor.lua	43254fa84ccf4044589f753871b61fb5a73f4277	576	22	3	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Sensor/ESM.lua	33af006586f8eb8bde89002b0ab9b4e1ebb1d050	28525	831	0	21	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Sensor/IRST.lua	03a16643cbaae4efc4b25129858d390eba6e0668	21341	717	0	28	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/Sensor/RWR.lua	cc1bb4dd63319663e0a539de22ddd16270cf6d32	40260	1366	0	33	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/SensorBackup.lua	4654f108f7fd6a663bcad38005821282be6e68fd	537	21	2	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/SensorBackup/IRST.lua	293adf52c8c7630d99c1d86db7988e860d08f9b4	11002	352	0	11	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/SensorBackup/RWR.lua	9ab7ae651c8a32d70d2060387bfcaaf0cee1ab37	10477	370	0	11	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretControls/VisualAndControl.lua	6adaf99d1a24fc4bf8b1e39a5f60951459460a97	122564	2499	5	20	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/Config/TurretSetup.lua	bf331252c1ab8ffeae0afe53e4f60c148caf183e	7691	236	0	1	0
+Workspace/VehiclesGarage/ChassisGloofuzz0782/Turret/AFG MK 2/GunMaskScript.lua	f645d7d95c89de926d838a1c7ed6f9079a865fd3	1056	25	0	2	0
+Workspace/breakables/breakitem.lua	9e3c19cc0098e59cf68e771deea928d7e054922c	3641	115	0	3	0
+Workspace/yaarhoonk/Desk/Screen/tv.lua	448b30ff0f835b8a1d82b0b97acab6ca99ee1b2f	921	41	0	1	0
