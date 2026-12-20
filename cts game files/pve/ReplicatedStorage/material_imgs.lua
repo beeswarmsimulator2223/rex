@@ -1,0 +1,32 @@
+-- Script path: game:GetService("ReplicatedStorage").material_imgs
+-- Decompile time: 0.39 ms
+
+return {
+    Coal = "rbxassetid://90005849389650",
+    Iron = "rbxassetid://137861323613521",
+    Iron_Ore = "rbxassetid://87248185107601",
+    Steel = "rbxassetid://132420537549429",
+    Aluminium = "rbxassetid://131533894327154",
+    Bauxite = "rbxassetid://96453891313102",
+    Copper = "rbxassetid://113560539586393",
+    Copper_Ore = "rbxassetid://138310059119022",
+    Titanium = "rbxassetid://138558539798649",
+    Titanium_Ore = "rbxassetid://81941233747161",
+    Silicon = "rbxassetid://107311025911322",
+    Chromium = "rbxassetid://86490822869859",
+    Chromite = "rbxassetid://94325741723441",
+    Resin = "rbxassetid://115726388500772",
+    Gyroscope = "rbxassetid://128877297778922",
+    Stabiliser = "rbxassetid://75397043763304",
+    Carbon_Fibre = "rbxassetid://82490282224960",
+    Circuitry = "rbxassetid://131906778630830",
+    Ceramic = "rbxassetid://91849367033260",
+    Composite = "rbxassetid://116535805462823",
+    Camera_Module = "rbxassetid://103332293018668",
+    Laser_Module = "rbxassetid://75464623128924",
+    Radar_Module = "rbxassetid://85942516949535",
+    IR_Camera_Module = "rbxassetid://98975344530851",
+    Computer_Systems = "rbxassetid://79111378453050",
+    Cyberware = "rbxassetid://114728110719428",
+    Ultra_Rare_Item = "rbxassetid://7227741150",
+}

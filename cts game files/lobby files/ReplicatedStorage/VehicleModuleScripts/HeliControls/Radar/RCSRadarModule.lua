@@ -1,0 +1,4 @@
+-- Script path: game:GetService("ReplicatedStorage").VehicleModuleScripts.HeliControls.Radar.RCSRadarModule
+-- Decompile time: 0.15 ms
+
+return require(game.ReplicatedStorage.VehicleModuleScripts.TurretControls.Radar.RCSRadarModule)

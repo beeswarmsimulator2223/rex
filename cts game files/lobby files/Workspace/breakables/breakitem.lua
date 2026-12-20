@@ -1,0 +1,115 @@
+-- Script path: game:GetService("Workspace").breakables.breakitem
+-- Decompile time: 7.51 ms
+
+local Parent = script.Parent
+game:GetService("TweenService")
+TweenInfo.new(0.5, Enum.EasingStyle.Circular, Enum.EasingDirection.Out)
+
+local breakrep = game.ReplicatedStorage:WaitForChild("breakrep")
+local u18 = {}
+
+function breakthing(a1) -- Line: 10; upvalues: u18 (val), breakrep (val)
+    if not a1:IsA("Model") then
+        return
+    end
+
+    local PrimaryPart = a1.PrimaryPart
+    PrimaryPart.Touched:Connect(function(a1_2)
+        -- Line: 16
+        -- upvalues: a1 (val), u18 (upval), breakrep (upval), PrimaryPart (val)
+        local hb
+
+        if a1:GetAttribute("ignore") then
+            return
+        end
+
+        if not a1:GetAttribute("broken")
+            and a1_2:IsDescendantOf(workspace.Vehicles)
+            and (math.abs(a1_2.AssemblyLinearVelocity.Magnitude)) < 10.709999999999999 then
+            if u18[a1] and not (1 < tick() - u18[a1]) then
+                if not a1:GetAttribute("broken")
+                    and a1_2:IsDescendantOf(workspace.Vehicles)
+                    and 10.709999999999999 <= (math.abs(a1_2.AssemblyLinearVelocity.Magnitude)) then
+                    if u18[a1] then
+                        u18[a1] = nil
+                    end
+
+                    a1:SetAttribute("broken", true)
+
+                    PrimaryPart.CanCollide = false
+                    PrimaryPart.CanQuery = false
+                    PrimaryPart.Transparency = 1
+
+                    if a1:FindFirstChild("hb", true) then
+                        hb = a1:FindFirstChild("hb", true)
+                        hb.Visible = false
+                    end
+
+                    for k in pairs(a1:GetChildren()) do
+                        for k2, v in pairs(PrimaryPart:GetChildren()) do
+                            if v:IsA("BasePart") then
+                                v.Transparency = 0
+                                v.Anchored = false
+                                v.CanCollide = true
+                                v.CanQuery = false
+                            end
+                        end
+                    end
+
+                    breakrep:FireServer(a1)
+                end
+
+                return
+            end
+
+            u18[a1] = (tick())
+            breakrep:FireServer(a1, nil, (math.abs(a1_2.AssemblyLinearVelocity.Magnitude)))
+
+            return
+        end
+
+        if not a1:GetAttribute("broken")
+            and a1_2:IsDescendantOf(workspace.Vehicles)
+            and 10.709999999999999 <= (math.abs(a1_2.AssemblyLinearVelocity.Magnitude)) then
+            if u18[a1] then
+                u18[a1] = nil
+            end
+
+            a1:SetAttribute("broken", true)
+
+            PrimaryPart.CanCollide = false
+            PrimaryPart.CanQuery = false
+            PrimaryPart.Transparency = 1
+
+            if a1:FindFirstChild("hb", true) then
+                hb = a1:FindFirstChild("hb", true)
+                hb.Visible = false
+            end
+
+            for k3 in pairs(a1:GetChildren()) do
+                for k4, i in pairs(PrimaryPart:GetChildren()) do
+                    if i:IsA("BasePart") then
+                        i.Transparency = 0
+                        i.Anchored = false
+                        i.CanCollide = true
+                        i.CanQuery = false
+                    end
+                end
+            end
+
+            breakrep:FireServer(a1)
+        end
+    end)
+end
+
+for k, v in pairs(Parent:GetChildren()) do
+    breakthing(v)
+end
+
+Parent.ChildAdded:Connect(function(a1) -- Line: 58
+    task.wait(1)
+
+    if a1.PrimaryPart then
+        breakthing(a1)
+    end
+end)

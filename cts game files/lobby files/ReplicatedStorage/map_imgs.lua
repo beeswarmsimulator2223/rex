@@ -1,0 +1,31 @@
+-- Script path: game:GetService("ReplicatedStorage").map_imgs
+-- Decompile time: 1.27 ms
+
+return {
+    ["Advance to Yew Kay"] = "rbxassetid://12175632522",
+    Afghantis = "rbxassetid://13179474556",
+    ["Arctic Sea"] = "rbxassetid://12175630587",
+    ["Fields of Ae"] = "rbxassetid://13065797927",
+    Karelia = "rbxassetid://12313806429",
+    ["Red Desert"] = "rbxassetid://12175627526",
+    ["The Square"] = "rbxassetid://12175625422",
+    ["The Square (Full)"] = "rbxassetid://12175625422",
+    ["Broken Arrow"] = "rbxassetid://12314665640",
+    ["3Fort"] = "rbxassetid://12314666991",
+    ["[BASEPLATE]"] = "rbxassetid://12314691309",
+    ["Production Line"] = "rbxassetid://12824968885",
+    ["The Moon"] = "rbxassetid://13976089288",
+    ["Nuclear Winter"] = "rbxassetid://13976088923",
+    Sinai = "rbxassetid://15234638432",
+    ["Middle East"] = "rbxassetid://15159395384",
+    ["Advance to Middle East"] = "rbxassetid://15159395384",
+    ["Arctic Base"] = "rbxassetid://16287247078",
+    ["Operation Mirage"] = "rbxassetid://78078051348644",
+    ["Point Alpha"] = "rbxassetid://87303280338003",
+    ["Point Beta"] = "rbxassetid://87303280338003",
+    Garage = "rbxassetid://76840115557256",
+    ["Red Desert Central"] = "rbxassetid://71873363993085",
+    Jungle = "rbxassetid://140265747657819",
+    ["Hexagone Est"] = "rbxassetid://73479593567902",
+    other = "rbxassetid://11359289914",
+}
