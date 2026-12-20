@@ -1,0 +1,9 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.ExpChat.ExpChat.Actions.AutocompleteDropdownDeactivated
+-- Decompile time: 0.91 ms
+
+return require((script:FindFirstAncestor("ExpChat")).Parent.Rodux).makeActionCreator(
+    script.Name,
+    function() -- Line: 9
+        return {}
+    end
+)

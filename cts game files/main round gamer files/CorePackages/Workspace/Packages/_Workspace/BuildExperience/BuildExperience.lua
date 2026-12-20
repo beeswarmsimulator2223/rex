@@ -1,0 +1,21 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.BuildExperience.BuildExperience
+-- Decompile time: 0.92 ms
+
+return {
+    AssistantBuild = require(script.Components.ChatSheet.AssistantBuild),
+    BuildPage = require(script.BuildPage),
+    BuildPillMenu = require(script.Components.BuildPillMenu.BuildPillMenu),
+    BuildPillMenuPortalHost = require(script.Components.BuildPillMenu.BuildPillMenuPortalHost),
+    BuildEventReceiver = require(script.BuildEventReceiver),
+    GetBuildPillMenuPortalStore = require(script.Stores.GetBuildPillMenuPortalStore),
+    GetAssistantBuildStore = require(script.Stores.GetAssistantBuildStore),
+    GetAdsCampaignDeepLinkStore = require(script.Stores.GetAdsCampaignDeepLinkStore),
+    requestAdsCampaign = require(script.utils.requestAdsCampaign),
+    GetCreatorAgentResumeStore = require(script.Stores.GetCreatorAgentResumeStore),
+    GetPlayButtonStore = require(script.Stores.GetPlayButtonStore),
+    mountChatSheet = require(script.mountChatSheet),
+    mountCreatorAgentResumeToastReceiver = require(script.mountCreatorAgentResumeToastReceiver),
+    sendBuildExperienceEvent = require(script.Telemetry.sendBuildExperienceEvent),
+    UnpublishedPlaytestModeTooltip = require(script.Components.UnpublishedPlaytestModeTooltip.UnpublishedPlaytestModeTooltip),
+    ["jest.config"] = script["jest.config"],
+}

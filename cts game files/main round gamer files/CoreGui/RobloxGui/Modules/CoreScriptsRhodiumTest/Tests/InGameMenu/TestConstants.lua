@@ -1,0 +1,4 @@
+-- Script path: game:GetService("CoreGui").RobloxGui.Modules.CoreScriptsRhodiumTest.Tests.InGameMenu.TestConstants
+-- Decompile time: 0.17 ms
+
+return {PageAnimationDuration = 0.5, OpenMoreMenuAnimationDuration = 0.5, CloseMoreMenuAnimationDuration = 1}

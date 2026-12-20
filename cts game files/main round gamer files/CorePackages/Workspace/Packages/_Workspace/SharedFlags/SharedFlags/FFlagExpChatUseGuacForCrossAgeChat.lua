@@ -1,0 +1,4 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.SharedFlags.SharedFlags.FFlagExpChatUseGuacForCrossAgeChat
+-- Decompile time: 0.43 ms
+
+return game:DefineFastFlag("ExpChatUseGuacForCrossAgeChat", false)

@@ -1,0 +1,32 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.SquadsCore.SquadsCore.Analytics.EventNames
+-- Decompile time: 0.49 ms
+
+return {
+    EnterSquadButtonPressed = "enterSquadButtonPressed",
+    MultiInviteMenuActionStatus = "multiInviteMenuActionStatus",
+    NoResponseInviteAgainOrAddOthers = "noResponseInviteAgainOrAddOthers",
+    PartySheetAction = "partySheetAction",
+    PartyCoplay = "partyCoplay",
+    ScheduledSquadAction = "scheduledSquadAction",
+    SquadInvitePageNavSource = "squadInvitePageNavSource",
+    SquadTopBannerClicked = "squadTopBannerClicked",
+    SquadExperienceInviteApiCall = "squadExperienceInviteApiCall",
+    SquadExperienceInviteStateChange = "squadExperienceInviteStateChange",
+    SquadInvite = "squadInvite",
+    SquadToastActions = "squadToastActions",
+    SquadVoteApiCall = "squadVoteApiCall",
+    SquadPromptResponded = "squadPromptResponded",
+    SquadCreateOrJoinFromRCC = "squadCreateOrJoinFromRCC",
+    SquadRegroupButtonClicked = "squadRegroupButtonClicked",
+    SquadRegroupPromptShown = "squadRegroupPromptShown",
+    SquadRegroupPromptClicked = "squadRegroupPromptClicked",
+    SquadExperienceInviteImpression = "squadExperienceInviteImpression",
+    LuckyRecommendationRowImpression = "luckyRecommendationRowImpression",
+    LuckyRecommendationInvoked = "luckyRecommendationInvoked",
+    LuckyRecommendationRevealShown = "luckyRecommendationRevealShown",
+    LuckyRecommendationRerolled = "luckyRecommendationRerolled",
+    LuckyRecommendationJoinTapped = "luckyRecommendationJoinTapped",
+    LuckyRecommendationErrorShown = "luckyRecommendationErrorShown",
+    LuckyRecommendationDismissed = "luckyRecommendationDismissed",
+    LuckyRecommendationExperienceInviteCreated = "luckyRecommendationExperienceInviteCreated",
+}

@@ -1,0 +1,4 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.GraphQLServer.GraphQLServer.graphql.luaTypeDefs.ProfileInsights
+-- Decompile time: 0.47 ms
+
+return "\ttype MutualFriend implements User {\n\t\tid: ID!\n\t\tusername: String!\n\t\tdisplayName: String!\n\t}\n\n\ttype ProfileInsights {\n\t\ttargetUserId: ID!\n\t\tmutualFriends: [MutualFriend!]\n\t\tisOfflineFrequents: Boolean!\n\t\tfriendshipAgeUnixSeconds: Int\n\t\tfriendRequestOriginSource: Int\n\t\taccountCreationDateUnixSeconds: Int\n\t\tlocalizedCountryName: String\n\t\tuserAgeVerifiedBracket: String\n\t}\n\n\ttype ProfileInsightsPages {\n\t\tid: ID!\n\t\tprofileInsights: [ProfileInsights!]\n\t}\n\n\ttype Query {\n\t\tprofilesInsights(userIds: [String]!, count: Int, pageId: String, rankingStrategy: String): ProfileInsightsPages\n\t\tprofilesInsightsByUserIds(userIds: [String]!, count: Int, rankingStrategy: String): [ProfileInsights]\n\t}\n"

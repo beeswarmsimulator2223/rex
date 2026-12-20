@@ -1,0 +1,16 @@
+-- Script path: game:GetService("CoreGui").RobloxGui.Modules.Settings["jest.config"]
+-- Decompile time: 1.14 ms
+
+local CorePackages = game:GetService("CorePackages")
+local JestConfigs = require(CorePackages.Workspace.Packages.JestConfigs)
+_G.__TESTEZ_RUNNING_TEST__ = true
+
+return {
+    displayName = "Settings",
+    testMatch = {"**/*.test"},
+    setupFilesAfterEnv = {
+        JestConfigs.setupFiles.UIBloxInitializer,
+        JestConfigs.setupFiles.createPromiseRejectionHandler(10, 10),
+        JestConfigs.setupFiles.RetryTimes,
+    },
+}

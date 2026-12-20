@@ -1,0 +1,219 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.HelpPage.HelpPage.Constants
+-- Decompile time: 6.26 ms
+
+local Parent_2 = script.Parent
+local Parent = Parent_2.Parent
+local Foundation = require(Parent.Foundation)
+local ExtraKeysEnum = require(Parent_2.Enums.ExtraKeysEnum)
+local TouchControlsEnum = require(Parent_2.Enums.TouchControlsEnum)
+local Enums = Foundation.Enums
+local IconName = Foundation.Enums.IconName
+local FFlagHelpPageCCL = require(Parent_2.Flags.FFlagHelpPageCCL)
+local FFlagRenameHelpToControls = require(Parent.SharedFlags).FFlagRenameHelpToControls
+local v1 = {
+    ZOOM = Enums.IconName.HandDualArrows,
+    TAP = Enums.IconName.HandHalfEllipse,
+    ROTATE = Enums.IconName.HandCurvedArrowLeft,
+}
+local v2 = {
+    [ExtraKeysEnum.Fn] = 1,
+    [Enum.KeyCode.LeftControl] = 2,
+    [Enum.KeyCode.LeftAlt] = 3,
+    [Enum.KeyCode.RightAlt] = 4,
+    [Enum.KeyCode.LeftShift] = 5,
+    [Enum.KeyCode.LeftSuper] = 6,
+    [Enum.KeyCode.F1] = 7,
+    [Enum.KeyCode.F2] = 8,
+    [Enum.KeyCode.F3] = 9,
+    [Enum.KeyCode.F4] = 10,
+    [Enum.KeyCode.F5] = 11,
+    [Enum.KeyCode.F6] = 12,
+    [Enum.KeyCode.F7] = 13,
+    [Enum.KeyCode.F8] = 14,
+    [Enum.KeyCode.F9] = 15,
+    [Enum.KeyCode.F10] = 16,
+    [Enum.KeyCode.F11] = 17,
+    [Enum.KeyCode.F12] = 18,
+    [Enum.KeyCode.Up] = 160,
+    [Enum.KeyCode.Left] = 161,
+    [Enum.KeyCode.Right] = 162,
+    [Enum.KeyCode.Down] = 163,
+    [ExtraKeysEnum.NumSequence] = 164,
+    [Enum.KeyCode.MouseLeftButton] = 165,
+    [Enum.KeyCode.MouseMiddleButton] = 166,
+    [ExtraKeysEnum.MouseWheel] = 167,
+    [Enum.KeyCode.MouseRightButton] = 168,
+}
+local v3 = {
+    [ExtraKeysEnum.MouseWheel] = "CoreScripts.InGameMenu.Controls.MouseWheel",
+    [Enum.KeyCode.Up] = "CoreScripts.InGameMenu.Controls.UpArrow",
+    [Enum.KeyCode.Down] = "CoreScripts.InGameMenu.Controls.DownArrow",
+    [Enum.KeyCode.Left] = "CoreScripts.InGameMenu.Controls.LeftArrow",
+    [Enum.KeyCode.Right] = "CoreScripts.InGameMenu.Controls.RightArrow",
+    [Enum.KeyCode.Space] = "CoreScripts.InGameMenu.Controls.Space",
+    [Enum.KeyCode.Backspace] = "CoreScripts.InGameMenu.Controls.Backspace",
+    [Enum.KeyCode.MouseLeftButton] = "CoreScripts.InGameMenu.Controls.LeftMouseButton",
+    [Enum.KeyCode.MouseRightButton] = "CoreScripts.InGameMenu.Controls.RightMouseButton",
+    [Enum.KeyCode.LeftShift] = "CoreScripts.InGameMenu.Controls.Shift",
+}
+local v4 = {
+    [ExtraKeysEnum.Fn] = "Fn",
+    [ExtraKeysEnum.NumSequence] = "1,2,3...",
+    [Enum.KeyCode.LeftControl] = "Ctrl",
+    [Enum.KeyCode.LeftAlt] = "Alt",
+    [Enum.KeyCode.RightAlt] = "Opt",
+    [Enum.KeyCode.LeftSuper] = "Cmd",
+    [Enum.KeyCode.Escape] = "Esc",
+    [Enum.KeyCode.Tab] = "Tab",
+    [Enum.KeyCode.F1] = "F1",
+    [Enum.KeyCode.F2] = "F2",
+    [Enum.KeyCode.F3] = "F3",
+    [Enum.KeyCode.F4] = "F4",
+    [Enum.KeyCode.F5] = "F5",
+    [Enum.KeyCode.F6] = "F6",
+    [Enum.KeyCode.F7] = "F7",
+    [Enum.KeyCode.F8] = "F8",
+    [Enum.KeyCode.F9] = "F9",
+    [Enum.KeyCode.F10] = "F10",
+    [Enum.KeyCode.F11] = "F11",
+    [Enum.KeyCode.F12] = "F12",
+}
+local v5 = {
+    [Enum.Platform.PS5] = true,
+    [Enum.Platform.PS4] = true,
+    [Enum.Platform.PS3] = true,
+}
+local v6 = {
+    [Enum.KeyCode.ButtonL2] = 1,
+    [Enum.KeyCode.ButtonL1] = 2,
+    [Enum.KeyCode.ButtonSelect] = 3,
+    [ExtraKeysEnum.TouchPad] = 4,
+    [Enum.KeyCode.Thumbstick1] = 5,
+    [Enum.KeyCode.DPadUp] = 6,
+    [Enum.KeyCode.DPadLeft] = 7,
+    [Enum.KeyCode.DPadRight] = 8,
+    [Enum.KeyCode.DPadDown] = 9,
+    [ExtraKeysEnum.DPad] = 10,
+    [Enum.KeyCode.ButtonL3] = 11,
+    [Enum.KeyCode.ButtonR3] = 12,
+    [Enum.KeyCode.Thumbstick2] = 13,
+    [Enum.KeyCode.ButtonA] = 14,
+    [Enum.KeyCode.ButtonX] = 15,
+    [Enum.KeyCode.ButtonB] = 16,
+    [Enum.KeyCode.ButtonY] = 17,
+    [Enum.KeyCode.ButtonStart] = 18,
+    [Enum.KeyCode.ButtonR1] = 19,
+    [Enum.KeyCode.ButtonR2] = 20,
+}
+local v7 = {}
+v7[Enum.KeyCode.ButtonL2] = IconName.XboxLt
+v7[Enum.KeyCode.ButtonL1] = IconName.XboxLb
+v7[Enum.KeyCode.ButtonSelect] = IconName.XboxView
+v7[Enum.KeyCode.DPadUp] = IconName.XboxDpadUp
+v7[Enum.KeyCode.DPadLeft] = IconName.XboxDpadLeft
+v7[Enum.KeyCode.DPadRight] = IconName.XboxDpadRight
+v7[Enum.KeyCode.DPadDown] = IconName.XboxDpadDown
+v7[ExtraKeysEnum.DPad] = IconName.XboxDpad
+v7[Enum.KeyCode.Thumbstick1] = IconName.XboxStickLeftDirectional
+v7[Enum.KeyCode.ButtonL3] = IconName.XboxStickLeft
+v7[Enum.KeyCode.ButtonR3] = IconName.XboxStickRight
+v7[Enum.KeyCode.Thumbstick2] = IconName.XboxStickRightDirectional
+v7[Enum.KeyCode.ButtonA] = IconName.XboxA
+v7[Enum.KeyCode.ButtonX] = IconName.XboxX
+v7[Enum.KeyCode.ButtonB] = IconName.XboxB
+v7[Enum.KeyCode.ButtonY] = IconName.XboxY
+v7[Enum.KeyCode.ButtonStart] = IconName.XboxMenu
+v7[Enum.KeyCode.ButtonR1] = IconName.XboxRb
+v7[Enum.KeyCode.ButtonR2] = IconName.XboxRt
+local v8 = {}
+v8[Enum.KeyCode.ButtonL2] = IconName.PsL2
+v8[Enum.KeyCode.ButtonL1] = IconName.PsL1
+v8[Enum.KeyCode.ButtonSelect] = IconName.Ps4Share
+v8[ExtraKeysEnum.TouchPad] = IconName.Ps4Touchpad
+v8[Enum.KeyCode.DPadUp] = IconName.PsDpadUp
+v8[Enum.KeyCode.DPadLeft] = IconName.PsDpadLeft
+v8[Enum.KeyCode.DPadRight] = IconName.PsDpadRight
+v8[Enum.KeyCode.DPadDown] = IconName.PsDpadDown
+v8[ExtraKeysEnum.DPad] = IconName.PsDpad
+v8[Enum.KeyCode.Thumbstick1] = IconName.PsStickLeft
+v8[Enum.KeyCode.ButtonL3] = IconName.PsL3
+v8[Enum.KeyCode.ButtonR3] = IconName.PsR3
+v8[Enum.KeyCode.Thumbstick2] = IconName.PsStickRight
+v8[Enum.KeyCode.ButtonA] = IconName.PsX
+v8[Enum.KeyCode.ButtonX] = IconName.PsSquare
+v8[Enum.KeyCode.ButtonB] = IconName.PsCircle
+v8[Enum.KeyCode.ButtonY] = IconName.PsTriagle
+v8[Enum.KeyCode.ButtonStart] = IconName.Ps4Options
+v8[Enum.KeyCode.ButtonR1] = IconName.PsR1
+v8[Enum.KeyCode.ButtonR2] = IconName.PsR2
+local v9 = {}
+v9[ExtraKeysEnum.TouchPad] = IconName.Ps5Touchpad
+v9[Enum.KeyCode.ButtonSelect] = IconName.Ps5Share
+v9[Enum.KeyCode.ButtonStart] = IconName.Ps5Options
+local v10 = {}
+v10[Enum.KeyCode.ButtonSelect] = IconName.XboxMenu
+v10[Enum.KeyCode.Thumbstick1] = IconName.XboxStickLeftDirectional
+v10[Enum.KeyCode.ButtonL3] = IconName.XboxStickLeft
+v10[Enum.KeyCode.DPadDown] = IconName.XboxX
+v10[Enum.KeyCode.DPadUp] = IconName.XboxY
+v10[Enum.KeyCode.ButtonA] = IconName.XboxA
+v10[Enum.KeyCode.ButtonB] = IconName.XboxB
+v10[Enum.KeyCode.ButtonR3] = IconName.XboxStickRight
+v10[Enum.KeyCode.Thumbstick2] = IconName.XboxStickRightDirectional
+local v11 = {}
+v11[TouchControlsEnum.TopLeft] = v1.ZOOM
+v11[TouchControlsEnum.TopMidTap] = v1.TAP
+v11[TouchControlsEnum.TopMidRotate] = v1.ROTATE
+v11[TouchControlsEnum.TopRightTap] = v1.TAP
+v11[TouchControlsEnum.TopRightRotate] = v1.ROTATE
+v11[TouchControlsEnum.BottomLeftTap] = v1.TAP
+v11[TouchControlsEnum.BottomLeftRotate] = v1.ROTATE
+v11[TouchControlsEnum.BottomMid] = nil
+v11[TouchControlsEnum.BottomRight] = v1.TAP
+
+return {
+    HELP_PAGE = {
+        PAGE_ID = "helppage",
+        TAB_HEADER = {
+            NAME = "HelpTab",
+            ICON = "icons/menu/help",
+            TEXT = if not FFlagRenameHelpToControls then
+                "CoreScripts.Feedback.Help.MainHeader"
+            else
+                "CoreScripts.InGameMenu.Controls.ControlsPage",
+        },
+        KEYCODES_LOCALIZED = v3,
+        KEYCODES_UNLOCALIZED = v4,
+        KEYCODE_ORDER = v2,
+        SEPARATORS = {COMBO = " + ", ALTERNATIVE = "/"},
+        GAMEPAD_PLAYSTATION_PLATFORMS = v5,
+        GAMEPAD_LAYOUT_ORDER = v6,
+        GAMEPAD_ICON_MAP_XBOX = v7,
+        GAMEPAD_ICON_MAP_PLAYSTATION = v8,
+        GAMEPAD_ICON_MAP_PLAYSTATION_5 = v9,
+        GAMEPAD_ICON_MAP_SPATIAL = v10,
+        GAMEPAD_CUTOFFS = {LEFT_COL = 11, BOTTOM_RIGHT_COL = 13},
+        GAMEPAD_SIZES = {
+            IMAGE_ASPECT_RATIO = 1.289,
+            IMAGE_MULTIPLIER_DEFAULT = 0.5,
+            COL_SCALE_PORTRAIT = 0.75,
+            COL_SCALE_VR = 0.75,
+            IMAGE_MULTIPLIER_PORTRAIT = 0.75,
+            IMAGE_MULTIPLIER_VR = 0.45,
+            RIGHT_COL_SCALE = 0.75,
+            RIGHT_COL_SCALE_VR = 0.715,
+            NO_PADDING_CUTOFF_Y = 650,
+            COL_SIZE = 0.25,
+            COL_SIZE_PORTRAIT = 0.5,
+            LEFT_COL_SCALE = if not FFlagHelpPageCCL then 0.285 else 0.25,
+        },
+        TOUCH_ENUM_TO_ICON = v11,
+        TOUCH_ICONS = v1,
+        TOUCH_OFFSETS = {
+            SMALL_SCREEN_CUTOFF_X = 700,
+            SMALL_SCREEN_CUTOFF_Y = 500,
+            SMALL_SCREEN_OFFSET = 150,
+            BIG_SCREEN_OFFSET = 335,
+        },
+    },
+}

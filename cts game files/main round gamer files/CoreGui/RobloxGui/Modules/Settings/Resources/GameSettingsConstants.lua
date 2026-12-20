@@ -1,0 +1,97 @@
+-- Script path: game:GetService("CoreGui").RobloxGui.Modules.Settings.Resources.GameSettingsConstants
+-- Decompile time: 5.01 ms
+
+local Modules = game:GetService("CoreGui"):WaitForChild("RobloxGui").Modules
+local CorePackages = game:GetService("CorePackages")
+local GetFFlagEnablePlayerNamesEnabledSetting = require(Modules.Settings.Flags.GetFFlagEnablePlayerNamesEnabledSetting)
+local FFlagBadgeVisibilitySettingEnabled = require(CorePackages.Workspace.Packages.SharedFlags).FFlagBadgeVisibilitySettingEnabled
+local EngineFeature = game:GetEngineFeature("RUUserScalePreferenceAPI")
+local FFlagUIScaleEngineOptions = require(CorePackages.Workspace.Packages.SharedFlags).FFlagUIScaleEngineOptions
+local FFlagAIRephraseSettingEnabled = require(CorePackages.Workspace.Packages.SharedFlags).FFlagAIRephraseSettingEnabled
+local FFlagChatSummariesSettingEnabled = require(CorePackages.Workspace.Packages.SharedFlags).FFlagChatSummariesSettingEnabled
+local FFlagExpChatDictationVoiceTypingModeSetting = require(CorePackages.Workspace.Packages.SharedFlags).FFlagExpChatDictationVoiceTypingModeSetting
+local FFlagVoiceVolumeControlsEnableVoiceChatVolumeSlider = require(Modules.Settings.Flags.FFlagVoiceVolumeControlsEnableVoiceChatVolumeSlider)
+local FFlagFriendsCallingCallVolumeSlider = require(Modules.Settings.Flags.FFlagFriendsCallingCallVolumeSlider)
+local isInExperienceUIVREnabled = require(CorePackages.Workspace.Packages.SharedExperimentDefinition).isInExperienceUIVREnabled
+local v1 = require(CorePackages.Packages.ReactUtils).createNextOrder()
+local v2 = {
+    MoreSettingsBanner = v1(),
+    AudioHeader = v1(),
+    VolumeFrame = v1(),
+    VoiceChatVolumeFrame = if not FFlagVoiceVolumeControlsEnableVoiceChatVolumeSlider then nil else v1(),
+    PartyVoiceVolumeFrame = v1(),
+    CallVolumeFrame = if not FFlagFriendsCallingCallVolumeSlider then nil else v1(),
+    DeviceFrameInput = v1(),
+    DeviceFrameOutput = v1(),
+    AudioDivider = v1(),
+    LanguageHeader = v1(),
+    VoiceTypingModeFrame = if not FFlagExpChatDictationVoiceTypingModeSetting then nil else v1(),
+    ChatModerationFrame = v1(),
+    VoiceConnectDisconnectSelector = v1(),
+    VoiceConnectFrame = v1(),
+    VoiceDisconnectFrame = v1(),
+    ChatSummariesFrame = if not FFlagChatSummariesSettingEnabled then nil else v1(),
+    AIRephraseFrame = if not FFlagAIRephraseSettingEnabled then nil else v1(),
+    PlayerChoiceTranslationFrame = if not game:GetEngineFeature("InExperiencePlayerChoiceToggle") then nil else v1(),
+    LanguageSelectorFrame = v1(),
+    FeedbackModeButton = v1(),
+    ChatTranslationFrame = v1(),
+    ChatLanguageSelectorFrame = v1(),
+    ChatTranslationToggleFrame = v1(),
+    ChatNotificationsFrame = v1(),
+    LanguageDivider = v1(),
+    DisplayHeader = v1(),
+    OverscanAdjustButton = v1(),
+    FullScreenFrame = v1(),
+    UIScaleEngineModeFrame = if not FFlagUIScaleEngineOptions then nil else v1(),
+    UIScaleEngineFrame = if not FFlagUIScaleEngineOptions then nil else v1(),
+    PreferredTransparencyFrame = v1(),
+    PreferredTextSizeFrame = v1(),
+    UIScaleModeFrame = if not EngineFeature then nil else v1(),
+    UIScaleFrame = if not EngineFeature then nil else v1(),
+    VRComfortSettingFrame = if not isInExperienceUIVREnabled then nil else v1(),
+    VRVignetteEnabledFrame = if not isInExperienceUIVREnabled then nil else v1(),
+    VRSteppedRotationEnabledFrame = if not isInExperienceUIVREnabled then nil else v1(),
+    VRThirdPersonFixedCamEnabledFrame = if not isInExperienceUIVREnabled then nil else v1(),
+    VRSafetyBubbleModeFrame = if not isInExperienceUIVREnabled then nil else v1(),
+    PerformanceStatsFrame = v1(),
+    MicroProfilerFrame = v1(),
+    GraphicsEnablerFrame = v1(),
+    GraphicsQualityFrame = v1(),
+    HapticsFrame = v1(),
+    ReducedMotionFrame = v1(),
+    FramerateCap = v1(),
+    VREnabledFrame = v1(),
+    DisplayDivider = v1(),
+    ViewAndControlsHeader = v1(),
+    CameraModeFrame = v1(),
+    CameraInvertedFrame = v1(),
+    CameraSensitivityFrame = v1(),
+    MouseAdvancedFrame = v1(),
+    GamepadSensitivityFrame = v1(),
+    MovementModeFrame = v1(),
+    ShiftLockFrame = v1(),
+    CameraDeviceFrame = v1(),
+    UiNavigationKeyBindEnabledFrame = v1(),
+    DeveloperConsoleButton = v1(),
+    PlayerNamesEnabledFrame = if not GetFFlagEnablePlayerNamesEnabledSetting() then nil else v1(),
+    BadgeVisibilityFrame = if not FFlagBadgeVisibilitySettingEnabled then nil else v1(),
+    UiToggleRow = v1(),
+    UiToggleRowCustom = v1(),
+    UiToggleRowBillboards = v1(),
+    UiToggleRowNameplates = v1(),
+    FreecamToggleRow = v1(),
+    AccountDivider = v1(),
+    AccountHeader = v1(),
+    AccountManagementFrame = v1(),
+    InformationFrame = v1(),
+}
+
+if FFlagUIScaleEngineOptions then
+    local PreferredTransparencyFrame = v2.PreferredTransparencyFrame
+    local PreferredTextSizeFrame = v2.PreferredTextSizeFrame
+    v2.PreferredTextSizeFrame = PreferredTransparencyFrame
+    v2.PreferredTransparencyFrame = PreferredTextSizeFrame
+end
+
+return {SETTINGS_MENU_LAYOUT_ORDER = v2}

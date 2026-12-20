@@ -1,0 +1,58 @@
+-- Script path: game:GetService("CorePackages").Packages._Index.SocialLibraries.SocialLibraries.Components.Masks.Style.TestStyle
+-- Decompile time: 0.77 ms
+
+local v1 = {Transparency = 0, Color = Color3.fromRGB(255, 0, 255)}
+local v2 = {RelativeSize = 1, RelativeMinSize = 1, Font = Enum.Font.GothamSemibold}
+
+return {
+    Theme = {
+        BackgroundDefault = v1,
+        BackgroundContrast = v1,
+        BackgroundMuted = v1,
+        BackgroundUIDefault = v1,
+        BackgroundUIContrast = v1,
+        BackgroundOnHover = v1,
+        BackgroundOnPress = v1,
+        UIDefault = v1,
+        UIMuted = v1,
+        UIEmphasis = v1,
+        ContextualPrimaryDefault = v1,
+        ContextualPrimaryOnHover = v1,
+        ContextualPrimaryContent = v1,
+        SystemPrimaryDefault = v1,
+        SystemPrimaryOnHover = v1,
+        SystemPrimaryContent = v1,
+        SecondaryDefault = v1,
+        SecondaryOnHover = v1,
+        SecondaryContent = v1,
+        IconDefault = v1,
+        IconEmphasis = v1,
+        IconOnHover = v1,
+        TextEmphasis = v1,
+        TextDefault = v1,
+        TextMuted = v1,
+        Divider = v1,
+        Overlay = v1,
+        DropShadow = v1,
+        NavigationBar = v1,
+        PlaceHolder = v1,
+        OnlineStatus = v1,
+        OfflineStatus = v1,
+        Success = v1,
+        Alert = v1,
+        Badge = v1,
+        BadgeContent = v1,
+    },
+    Font = {
+        BaseSize = 10,
+        Title = v2,
+        Header1 = v2,
+        Header2 = v2,
+        SubHeader1 = v2,
+        Body = v2,
+        CaptionHeader = v2,
+        CaptionSubHeader = v2,
+        CaptionBody = v2,
+        Footer = v2,
+    },
+}

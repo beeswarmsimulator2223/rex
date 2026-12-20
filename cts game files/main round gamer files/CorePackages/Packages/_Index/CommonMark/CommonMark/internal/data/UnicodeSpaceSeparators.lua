@@ -1,0 +1,22 @@
+-- Script path: game:GetService("CorePackages").Packages._Index.CommonMark.CommonMark.internal.data.UnicodeSpaceSeparators
+-- Decompile time: 1.01 ms
+
+return {
+    [32] = true,
+    [160] = true,
+    [5760] = true,
+    [8192] = true,
+    [8193] = true,
+    [8194] = true,
+    [8195] = true,
+    [8196] = true,
+    [8197] = true,
+    [8198] = true,
+    [8199] = true,
+    [8200] = true,
+    [8201] = true,
+    [8202] = true,
+    [8239] = true,
+    [8287] = true,
+    [12288] = true,
+}

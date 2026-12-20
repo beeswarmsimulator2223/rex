@@ -1,0 +1,21 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Index.AuthCommon.AuthCommon.DesignTokenMappers.authConsoleLayoutTokenMapper
+-- Decompile time: 0.42 ms
+
+local Parent = script:FindFirstAncestor("AuthCommon").Parent
+require(Parent.RobloxAppHooks)
+require(Parent.Style)
+
+return function(a1, a2) -- Line: 10
+    return {
+        robloxLogoTextImageUrl = "rbxasset://textures/ui/LuaApp/graphic/Auth/logo_white_1x.png",
+        containerWidth = 846,
+        containerHeight = 300,
+        dividerWidth = 640,
+        dividerHeight = 60,
+        dividerPadding = 3,
+        robloxLogoTextImageSize = UDim2.new(0, 476, 0, 88),
+        robloxLogoTextImagePosition = UDim2.new(0.5, 0, 0.28, 0),
+        buttonContainerPosition = UDim2.new(0.5, 0, 0.58, 0),
+        buttonPadding = a2.Size.Size_150,
+    }
+end

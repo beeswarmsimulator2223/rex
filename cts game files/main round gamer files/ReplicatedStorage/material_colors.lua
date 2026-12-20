@@ -1,0 +1,32 @@
+-- Script path: game:GetService("ReplicatedStorage").material_colors
+-- Decompile time: 1.59 ms
+
+return {
+    Coal = Color3.fromRGB(65, 70, 91),
+    Iron = Color3.fromRGB(200, 200, 200),
+    Steel = Color3.fromRGB(200, 200, 200),
+    Aluminium = Color3.fromRGB(36, 167, 117),
+    Copper = Color3.fromRGB(36, 167, 117),
+    Bauxite = Color3.fromRGB(36, 167, 117),
+    Titanium = Color3.fromRGB(65, 70, 91),
+    Chrom = Color3.fromRGB(32, 131, 197),
+    Silicon = Color3.fromRGB(32, 131, 197),
+    Resin = Color3.fromRGB(32, 131, 197),
+    Gyroscope = Color3.fromRGB(32, 131, 197),
+    Stabiliser = Color3.fromRGB(32, 131, 197),
+    Ceramic = Color3.fromRGB(122, 105, 209),
+    Carbon = Color3.fromRGB(122, 105, 209),
+    Circuitry = Color3.fromRGB(122, 105, 209),
+    Radar = Color3.fromRGB(122, 105, 209),
+    Laser = Color3.fromRGB(122, 105, 209),
+    ["Camera Module"] = Color3.fromRGB(122, 105, 209),
+    Composite = Color3.fromRGB(122, 105, 209),
+    ["IR Camera Module"] = Color3.fromRGB(255, 213, 0),
+    Computer = Color3.fromRGB(255, 213, 0),
+    Cyberware = Color3.fromRGB(255, 213, 0),
+    ["Ultra Rare Item"] = Color3.fromRGB(255, 44, 217),
+    Yen = Color3.fromRGB(227, 208, 110),
+    XP = Color3.fromRGB(85, 204, 240),
+    Quid = Color3.fromRGB(155, 146, 255),
+    Token = Color3.fromRGB(166, 255, 156),
+}

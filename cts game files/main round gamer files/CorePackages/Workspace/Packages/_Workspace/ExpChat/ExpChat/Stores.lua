@@ -1,0 +1,25 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.ExpChat.ExpChat.Stores
+-- Decompile time: 0.68 ms
+
+return {
+    GetAdorneeStore = require(script.GetAdorneeStore),
+    GetTransparencyStore = require(script.GetTransparencyStore),
+    GetMessagesStore = require(script.GetMessagesStore),
+    GetFocusNavigationStore = require(script.GetFocusNavigationStore),
+    GetCharacterStore = require(script.GetCharacterStore),
+    GetVoiceStore = require(script.GetVoiceStore),
+    GetProximityStore = require(script.GetProximityStore),
+    GetChatStatusStore = require(script.GetChatStatusStore),
+    GetChatConfigurationStore = require(script.GetChatConfigurationStore),
+    GetChannelTabsStore = require(script.GetChannelTabsStore),
+    GetChatWindowStatusStore = require(script.GetChatWindowStatusStore),
+    GetChatModerationStore = require(script.GetChatModerationStore),
+    GetUserChatSettingsStore = require(script.GetUserChatSettingsStore),
+    GetGlobalChatTooltipStore = require(script.GetGlobalChatTooltipStore),
+    GetChatTooltipStore = require(script.GetChatTooltipStore),
+    GetRewriteDropdownStore = require(script.GetRewriteDropdownStore),
+    GetGlobalMutedUsersStore = require(script.GetGlobalMutedUsersStore),
+    GetPresetChatStore = require(script.GetPresetChatStore),
+    GetDictationModeSettingStore = require(script.GetDictationModeSettingStore),
+    GetDictationStateStore = require(script.GetDictationStateStore),
+}

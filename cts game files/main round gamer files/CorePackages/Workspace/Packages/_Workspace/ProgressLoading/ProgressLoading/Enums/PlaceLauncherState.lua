@@ -1,0 +1,30 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.ProgressLoading.ProgressLoading.Enums.PlaceLauncherState
+-- Decompile time: 0.48 ms
+
+return {
+    Waiting = "Waiting",
+    Loading = "Loading",
+    Joining = "Joining",
+    Disabled = "Disabled",
+    Error = "Error",
+    GameEnded = "GameEnded",
+    GameFull = "GameFull",
+    UserLeft = "UserLeft",
+    Restricted = "Restricted",
+    Unauthorized = "Unauthorized",
+    Flooded = "Flooded",
+    HashExpired = "HashExpired",
+    HashException = "HashException",
+    PartyCannotFit = "PartyCannotFit",
+    HttpError = "HttpError",
+    UserPrivacyUnauthorized = "UserPrivacyUnauthorized",
+    Queued = "Queued",
+    CreatorExperienceBan = "CreatorExperienceBan",
+    AgeRestricted = "AgeRestricted",
+    RegionRestricted = "RegionRestricted",
+    InvalidTeleportToken = "InvalidTeleportToken",
+    RestrictedConsole = "RestrictedConsole",
+    RestrictedCrossPlay = "RestrictedCrossPlay",
+    CustomMsg = "CustomMsg",
+    OtherError = "OtherError",
+}

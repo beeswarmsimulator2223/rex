@@ -1,0 +1,2 @@
+-- DEX DUMP: Server Script updlabel (Script)
+-- Server script bytecode/source is not replicated to client by Roblox network engine.

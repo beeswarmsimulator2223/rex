@@ -1,0 +1,24 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Index.HttpClient.HttpClient
+-- Decompile time: 1.22 ms
+
+require(script.types)
+
+local decoders = require(script.decoders)
+local encoders = require(script.encoders)
+local statusCodeActions = require(script.statusCodeActions)
+
+return {
+    fetch = require(script.fetch),
+    asPromise = require(script.asPromise),
+    createMockNetwork = require(script.createMockNetwork),
+    addStatusCodeAction = statusCodeActions.add,
+    removeStatusCodeAction = statusCodeActions.remove,
+    createRequest = require(script.createRequest),
+    createRequestInternalNetwork = require(script.createRequestInternalNetwork),
+    createRequestAsyncNetwork = require(script.createRequestAsyncNetwork),
+    withRetry = require(script.withRetry),
+    encodeRaw = encoders.encodeRaw,
+    decodeJson = decoders.decodeJson,
+    decodeLegacyJson = decoders.decodeLegacyJson,
+    ["jest.config"] = script["jest.config"],
+}

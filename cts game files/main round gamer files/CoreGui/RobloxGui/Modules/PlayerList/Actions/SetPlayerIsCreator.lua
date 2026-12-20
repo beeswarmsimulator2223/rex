@@ -1,0 +1,9 @@
+-- Script path: game:GetService("CoreGui").RobloxGui.Modules.PlayerList.Actions.SetPlayerIsCreator
+-- Decompile time: 0.37 ms
+
+return require(script.Parent.Parent.ActionCreator)(
+    "SetPlayerIsCreator",
+    function(a1, a2) -- Line: 4
+        return {player = a1, userId = a1.UserId, isCreator = a2}
+    end
+)

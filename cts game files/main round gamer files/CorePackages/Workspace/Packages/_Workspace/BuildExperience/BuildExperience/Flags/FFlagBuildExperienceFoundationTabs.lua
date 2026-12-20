@@ -1,0 +1,4 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.BuildExperience.BuildExperience.Flags.FFlagBuildExperienceFoundationTabs
+-- Decompile time: 0.27 ms
+
+return game:DefineFastFlag("BuildExperienceFoundationTabs2", false)

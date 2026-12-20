@@ -1,0 +1,25 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.CrossExperienceVoice.CrossExperienceVoice.Hooks
+-- Decompile time: 0.96 ms
+
+return {
+    useCrossExperienceVoice = require(script.useCrossExperienceVoice),
+    useParticipants = require(script.useParticipants),
+    useParticipant = require(script.useParticipant),
+    useLastActiveParticipant = require(script.useLastActiveParticipant),
+    useIsActiveParticipant = require(script.useIsActiveParticipant),
+    useAnimatedTransparency = require(script.useAnimatedTransparency),
+    useSequentialAnimation = require(script.useSequentialAnimation),
+    useVoiceStatus = require(script.useVoiceStatus),
+    useIsVoiceConnected = require(script.useIsVoiceConnected),
+    useIsVoiceFocused = require(script.useIsVoiceFocused),
+    useBackgroundExperience = require(script.useBackgroundExperience),
+    useEnableAudioFocusToggle = require(script.useEnableAudioFocusToggle),
+    useIsVoiceRetriableError = require(script.useIsVoiceRetriableError),
+    useIsBackgroundDMActive = require(script.useIsBackgroundDMActive),
+    useIsParticipantMuted = require(script.useIsParticipantMuted),
+    useIsParticipantMutedLocally = require(script.useIsParticipantMutedLocally),
+    useIsParticipantInOtherAudioContext = require(script.useIsParticipantInOtherAudioContext),
+    useIsVoiceConnecting = require(script.useIsVoiceConnecting),
+    useIsVoiceDisconnected = require(script.useIsVoiceDisconnected),
+    useIsMicPermissionsError = require(script.useIsMicPermissionsError),
+}

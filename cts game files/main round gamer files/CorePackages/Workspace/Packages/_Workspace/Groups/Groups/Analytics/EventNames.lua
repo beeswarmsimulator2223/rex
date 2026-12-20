@@ -1,0 +1,26 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.Groups.Groups.Analytics.EventNames
+-- Decompile time: 0.86 ms
+
+return {
+    GroupsListCreateGroupClicked = "GroupsListCreateGroupClicked",
+    GroupsListPageExposure = "GroupsListPageExposure",
+    GroupHeaderJoinClicked = "GroupHeaderJoinClicked",
+    GroupHeaderDetailsExpanded = "GroupHeaderDetailsExpanded",
+    GroupHeaderOverflowMenuOpened = "GroupHeaderOverflowMenuOpened",
+    GroupHeaderOverflowMenuItemClicked = "GroupHeaderOverflowMenuItemClicked",
+    CommunitySessionStart = "CommunitySessionStart",
+    CommunitySessionEnd = "CommunitySessionEnd",
+    CommunityActivityTimeSlice = "CommunityActivityTimeSlice",
+    CommunitySidebarPageExposure = "CommunitySidebarPageExposure",
+    CommunitySidebarSessionStart = "CommunitySidebarSessionStart",
+    CommunitySidebarSessionEnd = "CommunitySidebarSessionEnd",
+    CommunitySidebarEntrypointExposure = "CommunitySidebarEntrypointExposure",
+    CommunitySidebarEntrypointClick = "CommunitySidebarEntrypointClick",
+    CommunitySidebarSectionClicked = "CommunitySidebarSectionClicked",
+    CommunitySidebarCategoryClicked = "CommunitySidebarCategoryClicked",
+    CommunitySidebarSectionToggled = "CommunitySidebarSectionToggled",
+    CommunitySidebarExploreClicked = "CommunitySidebarExploreClicked",
+    CommunitySidebarSearchClicked = "CommunitySidebarSearchClicked",
+    CommunitySidebarCreateClicked = "CommunitySidebarCreateClicked",
+    GroupHeaderMembersClicked = "GroupHeaderMembersClicked",
+}

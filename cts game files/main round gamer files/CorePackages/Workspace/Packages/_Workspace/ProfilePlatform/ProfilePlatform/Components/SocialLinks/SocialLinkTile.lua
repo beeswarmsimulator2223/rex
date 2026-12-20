@@ -1,0 +1,84 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.ProfilePlatform.ProfilePlatform.Components.SocialLinks.SocialLinkTile
+-- Decompile time: 4.04 ms
+
+local Parent = script:FindFirstAncestor("ProfilePlatform").Parent
+local React = require(Parent.React)
+local UIBlox = require(Parent.UIBlox)
+local IconButton = UIBlox.App.Button.IconButton
+local IconSize = UIBlox.App.ImageSet.Enum.IconSize
+local useStyle = UIBlox.Core.Style.useStyle
+local Medium = IconSize.Medium
+
+return function(a1)
+    -- Line: 24
+    -- upvalues: useStyle (val), React (val), IconButton (val), Medium (val)
+    -- types: a1: table
+    local v1 = useStyle()
+    local v2 = a1.tileSize or 80
+
+    return React.createElement(
+        "Frame",
+        {
+            BackgroundTransparency = 1,
+            LayoutOrder = a1.layoutOrder,
+            Size = UDim2.new(0, v2, 0, v2 + 24),
+            Name = "SocialLinkTile_" .. a1.name,
+        },
+        {
+            UIListLayout = React.createElement(
+                "UIListLayout",
+                {
+                    FillDirection = Enum.FillDirection.Vertical,
+                    SortOrder = Enum.SortOrder.LayoutOrder,
+                    HorizontalAlignment = Enum.HorizontalAlignment.Center,
+                    Padding = UDim.new(0, 8),
+                }
+            ),
+            TextLabel = React.createElement(
+                "TextLabel",
+                {
+                    LayoutOrder = 2,
+                    BackgroundTransparency = 1,
+                    TextSize = 14,
+                    TextWrapped = true,
+                    Name = "NameLabel",
+                    Size = UDim2.new(1, 0, 0, 24),
+                    Text = a1.name,
+                    TextColor3 = v1.Theme.TextDefault.Color,
+                    Font = Enum.Font.GothamMedium,
+                    TextTruncate = Enum.TextTruncate.AtEnd,
+                    TextXAlignment = Enum.TextXAlignment.Center,
+                }
+            ),
+            IconBackground = React.createElement(
+                "Frame",
+                {
+                    LayoutOrder = 1,
+                    BackgroundTransparency = 0.9,
+                    BorderSizePixel = 0,
+                    Name = "IconBackground",
+                    Size = UDim2.fromOffset(84, 84),
+                    AnchorPoint = Vector2.new(0.5, 0.5),
+                    Position = UDim2.fromScale(0.5, 0.5),
+                },
+                {
+                    UICorner = React.createElement(
+                        "UICorner",
+                        {CornerRadius = UDim.new(1, 0)}
+                    ),
+                    IconButton = React.createElement(
+                        IconButton,
+                        {
+                            backgroundTransparency = 1,
+                            icon = a1.icon,
+                            size = UDim2.fromOffset(84, 84),
+                            iconColor3 = v1.Theme.IconEmphasis.Color,
+                            iconSize = Medium,
+                            onActivated = a1.onActivated,
+                        }
+                    ),
+                }
+            ),
+        }
+    )
+end

@@ -1,0 +1,16 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Index.FriendsRodux.FriendsRodux.Actions
+-- Decompile time: 0.35 ms
+
+return function(a1) -- Line: 1
+    return {
+        FriendshipCreated = require(script.FriendshipCreated),
+        FriendshipDestroyed = require(script.FriendshipDestroyed),
+        RequestReceivedCountUpdated = require(script.RequestReceivedCountUpdated),
+        ClearNewFriendRequestsCountUpdated = require(script.ClearNewFriendRequestsCountUpdated),
+        FriendRequestCreated = require(script.FriendRequestCreated),
+        FriendRequestDeclined = require(script.FriendRequestDeclined),
+        RecommendationCreated = require(script.RecommendationCreated),
+        RecommendationDestroyed = require(script.RecommendationDestroyed),
+        RecommendationSourceCreated = require(script.RecommendationSourceCreated),
+    }
+end

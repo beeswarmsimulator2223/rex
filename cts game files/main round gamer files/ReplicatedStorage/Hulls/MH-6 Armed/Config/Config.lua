@@ -1,0 +1,91 @@
+-- Script path: game:GetService("ReplicatedStorage").Hulls["MH-6 Armed"].HullNode.Config.Config
+-- Decompile time: 2.38 ms
+
+local v1 = {
+    STUDS_PER_METER = 3.57,
+    METERS_PER_SECOND_TO_KNOTS = 1.94384,
+    GRAVITY = workspace.Gravity,
+    SERVICE_CEILING_M = 600,
+    AMBIENT_TEMP_C_DEFAULT = 15,
+    ENGINE_POWER = 1,
+    FUEL_BURN_RATE = 2.6,
+    ROTOR_INERTIA = 2,
+    ROTOR_MIN_RPM = 0,
+    ROTOR_MAX_RPM = 275,
+    ROTOR_IDLE_RPM = 264,
+    ROTOR_GOV_SPEED = 5.3,
+    COLLECTIVE_MIN = 0,
+    COLLECTIVE_MAX = 1,
+    COLLECTIVE_RATE = 0.7,
+    CYCLIC_AUTHORITY = 1,
+    CYCLIC_TILT_ANGLE = 5,
+    CYCLIC_DAMPING = 0.7,
+    CYCLIC_INERTIA_PITCH = 4,
+    CYCLIC_INERTIA_ROLL = 5,
+    CYCLIC_INERTIA_YAW = 3,
+    DISK_AREA = 130,
+    BLADE_CHORD = 0.3,
+    BLADE_LIFT_COEFF = 0.87,
+    ETL_START_SPEED = 8,
+    ETL_PEAK_SPEED = 16,
+    ETL_BONUS = 0.25,
+    YAW_STABILITY = 0.7,
+    TAIL_ROTOR_AUTHORITY = 0.7,
+    AUTOROT_ENTRY_SPEED = -10,
+    AUTOROT_RPM_GAIN = 5.5,
+    AUTOROT_DRAG_MULT = 0.5,
+    GROUND_EFFECT_HEIGHT = 28,
+    GROUND_EFFECT_BONUS = 0.4,
+    PARASITE_DRAG_BASE = 0.004,
+    INDUCED_DRAG_FACTOR = 0.02,
+    PROFILE_DRAG = 0.006,
+    DIRECTIONAL_DRAG = {
+        FRONT = 0.05,
+        REAR = 1.05,
+        LEFT = 2.05,
+        RIGHT = 2.05,
+        TOP = 0.45,
+        BOTTOM = 0.45,
+    },
+    CAMERA_OFFSET = Vector3.new(5, 3, 30),
+    CAMERA_SMOOTH_SPEED = 5,
+    MOUSE_SENSITIVITY = 0.1,
+    NORMAL_FOV = 70,
+    ZOOM_FOV = 20,
+    COCKPIT_VIEW_FOV = 90,
+    ZOOM_SPEED = 4,
+    FIRST_PERSON_KEY = Enum.KeyCode.V,
+    GAIN_MULT = 1,
+    BASE_PITCH_GAIN = 1,
+    BASE_ROLL_GAIN = 1,
+    BASE_YAW_GAIN = 1,
+    MOUSE_PITCH_GAIN_MULTIPLIER = 1,
+    MOUSE_ROLL_GAIN_MULTIPLIER = 1,
+    MOUSE_YAW_GAIN_MULTIPLIER = 1,
+    MOUSE_CURVE = 0.6,
+    MOUSE_MAX_BANK_DEG = 35,
+    MOUSE_BANK_LIMIT_SOFTNESS = 8,
+    MANUAL_PITCH_GAIN = 1,
+    MANUAL_ROLL_GAIN = 1.5,
+    MANUAL_YAW_GAIN = 1,
+    MANUAL_RAMP_UP_SPEED = 6,
+    MANUAL_RAMP_DOWN_SPEED = 100,
+    PITCH_CLAMP = 1,
+    ROLL_CLAMP = 1,
+    YAW_CLAMP = 1,
+    AUTO_LEVEL_STRENGTH = 1,
+    YOKE_RETURN_SPEED = 0.5,
+    YOKE_PITCH_SCALE = 0.5,
+    YOKE_COORD_GAIN = 0.9,
+}
+local Profiles = script:FindFirstChild("Profiles")
+
+if Profiles then
+    local v2 = require(Profiles)
+
+    if v2.DRAG_CURVE then
+        v1.DRAG_CURVE = v2.DRAG_CURVE
+    end
+end
+
+return v1

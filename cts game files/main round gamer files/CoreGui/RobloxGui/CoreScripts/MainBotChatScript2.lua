@@ -1,0 +1,1 @@
+-- DEX DUMP FAIL: CoreScripts/MainBotChatScript2 (CoreScript)

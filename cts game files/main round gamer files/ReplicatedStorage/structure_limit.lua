@@ -1,0 +1,96 @@
+-- Script path: game:GetService("ReplicatedStorage").structure_limit
+-- Decompile time: 1.00 ms
+
+return {
+    {
+        ammo = 100,
+        health = 100,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 200,
+    },
+    {
+        ammo = 100,
+        health = 100,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 200,
+    },
+    {
+        ammo = 150,
+        health = 150,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 300,
+    },
+    {
+        ammo = 150,
+        health = 150,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 300,
+    },
+    {
+        ammo = 200,
+        health = 200,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 400,
+    },
+    {
+        ammo = 200,
+        health = 200,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 400,
+    },
+    {
+        ammo = 250,
+        health = 250,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 500,
+    },
+    {
+        ammo = 250,
+        health = 250,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 500,
+    },
+    {
+        ammo = 350,
+        health = 350,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 700,
+    },
+    {
+        ammo = 350,
+        health = 350,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 700,
+    },
+    {
+        ammo = 550,
+        health = 550,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 1100,
+    },
+    {
+        ammo = 550,
+        health = 550,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 1100,
+    },
+    {
+        ammo = 550,
+        health = 550,
+        structure = 140,
+        structureallowed = 140,
+        allowed = 1100,
+    },
+}

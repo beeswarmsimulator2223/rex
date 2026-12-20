@@ -1,0 +1,32 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Index.IAPExperience.IAPExperience.Generic.Events.TooExpensiveUpsellCounter
+-- Decompile time: 0.64 ms
+
+local Parent = (script:FindFirstAncestor("IAPExperience")).Parent
+local LoggingProtocol = require(Parent.LoggingProtocol)
+
+return {
+    TooExpensiveUpsellShownCounter = {
+        eventName = "TooExpensiveUpsellShownCounter",
+        throttlingPercentage = 100,
+        description = "Counter fired when Robux too expensive upsell modal shown",
+        links = "",
+        backends = {LoggingProtocol.TelemetryBackends.Counter},
+        lastUpdated = {2025, 7, 29},
+    },
+    TooExpensiveUpsellFallbackShownCounter = {
+        eventName = "TooExpensiveUpsellFallbackShownCounter",
+        throttlingPercentage = 100,
+        description = "Counter fired when Robux too expensive fallback modal shown",
+        links = "",
+        backends = {LoggingProtocol.TelemetryBackends.Counter},
+        lastUpdated = {2025, 7, 29},
+    },
+    TooExpensiveUnifiedUpsellShownCounter = {
+        eventName = "TooExpensiveUnifiedUpsellShownCounter",
+        throttlingPercentage = 100,
+        description = "Counter fired when Robux too expensive unified upsell modal shown",
+        links = "",
+        backends = {LoggingProtocol.TelemetryBackends.Counter},
+        lastUpdated = {2025, 9, 29},
+    },
+}

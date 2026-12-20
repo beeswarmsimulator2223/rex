@@ -1,0 +1,44 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.AvatarExperienceNavigation.AvatarExperienceNavigation
+-- Decompile time: 4.72 ms
+
+local RegisterCustomGetStateForAction = require(script.NavigationActions.RegisterCustomGetStateForAction)
+local CustomGetStateForAction = require(script.Enums.CustomGetStateForAction)
+
+require(script.AvatarRoute.Types)
+require(script.Types.NavigationType)
+
+return {
+    AvatarRoute = {
+        Context = {
+            AvatarRouteContext = require(script.AvatarRoute.Context.AvatarRouteContext),
+        },
+        Hooks = {useAvatarRoute = require(script.AvatarRoute.Hooks.useAvatarRoute)},
+        RouteInfo = require(script.AvatarRoute.RouteInfo),
+        AvatarRoute = require(script.AvatarRoute.AvatarRoute),
+        AvatarScreenProperties = require(script.AvatarRoute.AvatarScreenProperties),
+        getActiveAvatarScreen = require(script.AvatarRoute.getActiveAvatarScreen),
+    },
+    Enums = {
+        AvatarScreen = require(script.Enums.AvatarScreen),
+        AvatarEditorNavigation = require(script.Enums.AvatarEditorNavigation),
+        AvatarRootNavigationAction = require(script.Enums.AvatarRootNavigationAction),
+        UnifiedLoggingSurface = require(script.Enums.UnifiedLoggingSurface),
+        DiscoveryTabCategory = require(script.Enums.DiscoveryTabCategory),
+        CustomGetStateForAction = CustomGetStateForAction,
+    },
+    Actions = {
+        DeregisterCustomGetStateForAction = require(script.NavigationActions.DeregisterCustomGetStateForAction),
+        RegisterCustomGetStateForAction = RegisterCustomGetStateForAction,
+        ClearScreens = require(script.NavigationActions.ClearScreens),
+        AvatarExperienceActions = require(script.NavigationActions.AvatarExperienceActions),
+    },
+    BackHandlerRegistry = require(script.BackHandlerRegistry),
+    Debug = {logOnOverlayClosed = require(script.Debug.logOnOverlayClosed)},
+    withMappedNavigationParams = require(script.withMappedNavigationParams),
+    Thunks = {
+        NavigateWithLock = require(script.Thunks.NavigateWithLock),
+        NavigateDownToAvatarScreen = require(script.Thunks.NavigateDownToAvatarScreen),
+    },
+    Utils = {closeGiftSendFlow = require(script.Utils.closeGiftSendFlow)},
+    ["jest.config"] = script["jest.config"],
+}

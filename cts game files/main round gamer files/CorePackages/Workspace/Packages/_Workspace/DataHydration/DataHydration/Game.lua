@@ -1,0 +1,95 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.DataHydration.DataHydration.Game
+-- Decompile time: 7.63 ms
+
+local Parent = script:FindFirstAncestor("DataHydration").Parent
+local createGameInfoStore = require(script.GameInfo.createGameInfoStore)
+local createFavoritesStore = require(script.Favorites.createFavoritesStore)
+local createFollowingsStore = require(script.Followings.createFollowingsStore)
+local createVotesStore = require(script.Votes.createVotesStore)
+local createUserVoteFeedbackMetadataStore = require(script.Votes.createUserVoteFeedbackMetadataStore)
+local createPlayabilityStore = require(script.Playability.createPlayabilityStore)
+local createAgeRecommendationStore = require(script.AgeRecommendations.createAgeRecommendationStore)
+local createGameMediaStore = require(script.GameMedia.createGameMediaStore)
+local createGameIconStore = require(script.GameIcon.createGameIconStore)
+local GameIconSize = require(script.GameIcon.GameIconSize)
+local getFavoritesStore = require(script.Favorites.getFavoritesStore)
+local getGameInfoStore = require(script.GameInfo.getGameInfoStore)
+local getGameIconStore = require(script.GameIcon.getGameIconStore)
+local getFollowingsStore = require(script.Followings.getFollowingsStore)
+local getVotesStore = require(script.Votes.getVotesStore)
+local getUserVoteFeedbackMetadataStore = require(script.Votes.getUserVoteFeedbackMetadataStore)
+local getAgeRecommendationStore = require(script.AgeRecommendations.getAgeRecommendationStore)
+local getPlayabilityStore = require(script.Playability.getPlayabilityStore)
+local getGameMediaStore = require(script.GameMedia.getGameMediaStore)
+local getConnectionsPlayedStore = require(script.ConnectionsPlayed.getConnectionsPlayedStore)
+local createConnectionsPlayedStore = require(script.ConnectionsPlayed.createConnectionsPlayedStore)
+local GamePass = require(script.GamePass)
+local createGamePassStore = GamePass.createGamePassStore
+local getGamePassStore = GamePass.getGamePassStore
+local GameDeveloperProduct = require(script.GameDeveloperProduct)
+local createGameDeveloperProductStore = GameDeveloperProduct.createGameDeveloperProductStore
+local getGameDeveloperProductStore = GameDeveloperProduct.getGameDeveloperProductStore
+local GameSubscription = require(script.GameSubscription)
+local createGameSubscriptionStore = GameSubscription.createGameSubscriptionStore
+local getGameSubscriptionStore = GameSubscription.getGameSubscriptionStore
+
+require(script.Followings.FollowingsStoreTypes)
+require(script.Votes.VotesStoreTypes)
+
+local VotesUtils = require(script.Votes.VotesUtils)
+require(script.Favorites.FavoritesStoreTypes)
+require(script.AgeRecommendations.AgeRecommendationStoreTypes)
+
+local AgeRecommendationUtils = require(script.AgeRecommendations.AgeRecommendationUtils)
+require(script.GameInfo.GameInfoStoreTypes)
+require(script.GameIcon.GameIconStoreTypes)
+require(script.Playability.PlayabilityStoreTypes)
+require(script.GameMedia.GameMediaStoreTypes)
+require(script.Votes.UserVoteFeedbackMetadataStoreTypes)
+require(script.GamePass.GamePassStoreTypes)
+require(script.GameDeveloperProduct.GameDeveloperProductStoreTypes)
+require(script.GameSubscription.GameSubscriptionStoreTypes)
+require(script.GamePassVote.GamePassVoteStoreTypes)
+
+local FFlagLuaAppDataHydrationConnectionsPlayedStore = require(Parent.SharedFlags).FFlagLuaAppDataHydrationConnectionsPlayedStore
+local FFlagSduiToggleGamePassVote = require(Parent.SharedFlags).FFlagSduiToggleGamePassVote
+
+return {
+    createGamePassStore = createGamePassStore,
+    getGamePassStore = getGamePassStore,
+    createGamePassVoteStore = if not FFlagSduiToggleGamePassVote then
+        nil
+    else
+        require(script.GamePassVote.createGamePassVoteStore),
+    getGamePassVoteStore = if not FFlagSduiToggleGamePassVote then
+        nil
+    else
+        require(script.GamePassVote.getGamePassVoteStore),
+    createGameDeveloperProductStore = createGameDeveloperProductStore,
+    getGameDeveloperProductStore = getGameDeveloperProductStore,
+    createGameSubscriptionStore = createGameSubscriptionStore,
+    getGameSubscriptionStore = getGameSubscriptionStore,
+    createFavoritesStore = createFavoritesStore,
+    createAgeRecommendationStore = createAgeRecommendationStore,
+    createFollowingsStore = createFollowingsStore,
+    createGameInfoStore = createGameInfoStore,
+    createPlayabilityStore = createPlayabilityStore,
+    createVotesStore = createVotesStore,
+    createUserVoteFeedbackMetadataStore = createUserVoteFeedbackMetadataStore,
+    createConnectionsPlayedStore = if not FFlagLuaAppDataHydrationConnectionsPlayedStore then nil else createConnectionsPlayedStore,
+    getFavoritesStore = getFavoritesStore,
+    getAgeRecommendationStore = getAgeRecommendationStore,
+    getFollowingsStore = getFollowingsStore,
+    getGameInfoStore = getGameInfoStore,
+    getPlayabilityStore = getPlayabilityStore,
+    getVotesStore = getVotesStore,
+    getUserVoteFeedbackMetadataStore = getUserVoteFeedbackMetadataStore,
+    VotesUtils = VotesUtils,
+    AgeRecommendationUtils = AgeRecommendationUtils,
+    getConnectionsPlayedStore = if not FFlagLuaAppDataHydrationConnectionsPlayedStore then nil else getConnectionsPlayedStore,
+    createGameMediaStore = createGameMediaStore,
+    getGameMediaStore = getGameMediaStore,
+    createGameIconStore = createGameIconStore,
+    getGameIconStore = getGameIconStore,
+    GameIconSize = GameIconSize,
+}

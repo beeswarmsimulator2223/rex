@@ -1,0 +1,4 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages.CoreScriptsRoactCommon.GetPlaytestModeStore
+-- Decompile time: 0.50 ms
+
+return require(script.Parent.Parent._Workspace.CoreScriptsRoactCommon.CoreScriptsRoactCommon.Stores.GetPlaytestModeStore)

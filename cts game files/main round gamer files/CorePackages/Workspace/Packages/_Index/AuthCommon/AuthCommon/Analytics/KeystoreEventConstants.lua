@@ -1,0 +1,29 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Index.AuthCommon.AuthCommon.Analytics.KeystoreEventConstants
+-- Decompile time: 0.40 ms
+
+return {
+    ctx = {keystoreLogin = "keystoreLogin"},
+    origin = {
+        getCredentialsNilResult = "getCredentialsNilResult",
+        getCredentialsEmptyResult = "getCredentialsNoResult",
+        getCredentialsExperimentV1User = "getCredentialsExperimentV1User",
+        getCredentialsControlV1User = "getCredentialsControlV1User",
+        getCredentialsExperimentV2User = "getCredentialsExperimentV2User",
+        getCredentialsControlV2User = "getCredentialsControlV2User",
+        getCredentialsPopulateUsername = "getCredentialsPopulateUsername",
+        gcsCase = "gcsCase",
+        regularAccountSuccess = "regularAccountSuccess",
+        successfulLogin = "successfulLogin",
+        hasTwoStepData = "hasTwoStepData",
+        failedLogin = "failedLogin",
+        failedLoginIncorrectPassword = "failedLoginIncorrectPassword",
+        redirectToLandingPage = "redirectToLandingPage",
+        redirectToLoginPage = "redirectToLoginPage",
+        saveCredentials = "saveCredentials",
+        getCredentials = "getCredentials",
+        intentionalLogoutDelete = "intentionalLogoutDelete",
+        remoteLogoutDelete = "remoteLogoutDelete",
+        underageDelete = "underageDelete",
+    },
+    eventNames = {pageLoad = "authPageload"},
+}

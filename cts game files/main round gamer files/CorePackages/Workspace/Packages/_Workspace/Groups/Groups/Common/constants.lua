@@ -1,0 +1,17 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.Groups.Groups.Common.constants
+-- Decompile time: 0.27 ms
+
+return {
+    THUMBNAIL_SIZE = 150,
+    THUMBNAIL_SIZE_SMALL = 75,
+    SMALL_SCREEN_HEIGHT_THRESHOLD = 600,
+    ACCEPT_DELAY_SECONDS = 2,
+    SIDEBAR_STALE_TIME_SEC = 30,
+    HEADER_STALE_TIME_SEC = 30,
+    OVERVIEW_LOCATION_TAB = "about",
+    OVERVIEW_UNDER_HEADER_CONTENT_TAG = "padding-top-large",
+    OVERVIEW_STALE_TIME_SEC = 30,
+    COMMUNITY_CONTENT_MAX_WIDTH = 970,
+    SIDEBAR_LIST_SIZE = "XSmall",
+    WEB_APP_VIEW_PARAM = "?view=app",
+}

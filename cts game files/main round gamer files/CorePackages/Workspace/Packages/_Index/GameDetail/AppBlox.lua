@@ -1,0 +1,4 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Index.GameDetail.AppBlox
+-- Decompile time: 0.24 ms
+
+return (require(script.Parent.Parent.Parent._Workspace.AppBlox.AppBlox))

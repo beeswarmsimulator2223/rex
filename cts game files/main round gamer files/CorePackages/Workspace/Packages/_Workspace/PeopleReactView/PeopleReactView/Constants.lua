@@ -1,0 +1,78 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.PeopleReactView.PeopleReactView.Constants
+-- Decompile time: 1.47 ms
+
+local Parent = (script:FindFirstAncestor("PeopleReactView")).Parent
+local IconName = (require(Parent.Foundation)).Enums.IconName
+local v1 = game:DefineFastString("UniversesExposedToPeopleCardsTooltipKey", "UniversesExposedToCardTooltipKey2")
+
+return {
+    PEOPLEPAGE = {
+        PAGE_ID = "peoplepage",
+        STACKED_ROW_MAX_WINDOW_WIDTH = 800,
+        TAB_HEADER = {
+            NAME = "PeopleTab",
+            TEXT = "CoreScripts.InGameMenu.PageTitle.Players",
+            ICON = "icons/menu/friends",
+        },
+        PEOPLE_LIST = {HEADER = "Feature.SettingsHub.PageTitle.InThisServer"},
+        PEOPLE_CARDS = {
+            MAX_CARD_COLUMNS = 5,
+            MIN_CARD_COLUMNS = 2,
+            MINIMUM_CARD_WIDTH = 136,
+            SIDE_SHEET_MINIMUM_CARD_WIDTH = 96,
+            PLACEHOLDER_CARD_ROW_COUNT = 2,
+        },
+        PERSON_ROW = {
+            PLATFORM_LOGO_IMAGE = "rbxasset://textures/ui/Shell/Icons/PlatformLogo@3x.png",
+            PLACEHOLDER_ROW_COUNT = 6,
+        },
+        CORE_BUTTONS = {
+            LOCALIZED_STRINGS = {
+                INVITE_FRIENDS = "CoreScripts.InGameMenu.PageTitle.InviteFriends",
+                JOIN_OR_INVITE = "CoreScripts.InGameMenu.PageTitle.JoinOrInvite",
+                MUTE_ALL = "Feature.SettingsHub.Action.MuteAll",
+                UNMUTE_ALL = "Feature.SettingsHub.Action.UnmuteAll",
+                MUTE_SELF = "CoreScripts.InGameMenu.QuickActions.MuteSelf",
+                UNMUTE_SELF = "CoreScripts.InGameMenu.QuickActions.UnmuteSelf",
+            },
+            ICON = {
+                MICROPHONE = "microphone",
+                MICROPHONE_MUTED = "microphone-slash",
+                HEADPHONE_NEW = "headphones",
+                HEADPHONE_MUTED_NEW = "headphones-slash",
+                INVITE_FRIENDS_NEW = "person-arrow-from-bottom-right",
+            },
+        },
+        PERSON_BUTTONS = {
+            LOCALIZED_STRINGS = {
+                BLOCK = "Feature.SettingsHub.Action.Block",
+                UNBLOCK = "Feature.SettingsHub.Action.Unblock",
+                FRIEND = "CoreScripts.InGameMenu.GameSettings.Friend",
+                ADD_FRIEND = "CoreScripts.InGameMenu.Actions.AddFriend",
+                REQUEST_SENT = "CoreScripts.InGameMenu.GameSettings.RequestSent",
+                MUTE = "Feature.SettingsHub.Label.Mute",
+                UNMUTE = "Feature.SettingsHub.Label.Unmute",
+                REPORT = "CoreScripts.InGameMenu.QuickActions.Report",
+            },
+            ICON = {
+                ADD_FRIEND_NEW = "person-plus",
+                BLOCK_NEW = "circle-slash",
+                FRIEND_NEW = "two-people",
+                REPORT_PLAYER_NEW = "speech-bubble-exclamation",
+                INSPECT_NEW = "magnifying-glass-plus",
+                REPORT_PLAYER_FLAG = IconName.Flag,
+            },
+        },
+        CARD_MENU = {LOCALIZED_STRINGS = {VOICE_SECTION_TITLE = "Feature.SettingsHub.Label.VoiceChat"}},
+        CARD_TOOLTIP = {
+            LOCALIZED_STRINGS = {
+                BUY_WHAT_THEYRE_WEARING = "Feature.SettingsHub.Prompt.BuyWhatTheyreWearing",
+                SELECT_AVATAR_TO_CHECKOUT_ITEMS = "Feature.SettingsHub.Description.SelectAvatarToCheckoutItems",
+                SELECT_USERNAME_TO_VIEW_PROFILE = "Feature.SettingsHub.Description.SelectUsernameToViewProfile",
+                OK = "Feature.SettingsHub.Action.Ok",
+            },
+            UNIVERSES_EXPOSED_TO_CARD_TOOLTIP = v1,
+        },
+        BUTTON_ACTIVATED_TABLE_KEYS = {SWITCH_SERVER = "switchServer"},
+    },
+}

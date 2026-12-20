@@ -1,0 +1,14 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Index.CredentialsProtocol.CredentialsProtocol["jest.config"]
+-- Decompile time: 0.98 ms
+
+local Parent = script.Parent.Parent
+local JestConfigs = require(Parent.Dev.JestConfigs)
+
+return {
+    displayName = "CredentialsProtocol",
+    testMatch = {"**/*.test"},
+    setupFilesAfterEnv = {
+        JestConfigs.setupFiles.createPromiseRejectionHandler(),
+        JestConfigs.setupFiles.RetryTimes,
+    },
+}

@@ -1,0 +1,70 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.PlayerList.PlayerList
+-- Decompile time: 5.65 ms
+
+require(script.Common.FocusNavHelper)
+
+local usePlayerListFocusNavigation = require(script.Hooks.usePlayerListFocusNavigation)
+local PlayerContextualMenuStore = require(script.Common.PlayerContextualMenuStore)
+local PlayerListContextMenuTelemetryAction = require(script.Common.PlayerListContextMenuTelemetryAction)
+
+return {
+    ["jest.config"] = script["jest.config"],
+    LeaderboardStoreInstanceManager = require(script.Common.LeaderboardStoreInstanceManager),
+    LeaderboardStoreContext = require(script.Common.LeaderboardStoreContext),
+    PlayerListVisibilityStore = require(script.Common.PlayerListVisibilityStore),
+    PlayerRelationshipStore = require(script.Common.PlayerRelationshipStore),
+    Flags = {
+        FFlagEnableMobilePlayerListOnGamepad = require(script.Flags.FFlagEnableMobilePlayerListOnGamepad),
+        FFlagPlayerListFoundationSubscriptionIcon = require(script.Flags.FFlagPlayerListFoundationSubscriptionIcon),
+        FFlagPlayerListFixPlatformLeaderboardSizing = require(script.Flags.FFlagPlayerListFixPlatformLeaderboardSizing),
+        FFlagPlayerListReskin = require(script.Flags.FFlagPlayerListReskin),
+        FFlagPlayerListTwoTabsOnLegacy = require(script.Flags.FFlagPlayerListTwoTabsOnLegacy),
+        FFlagPlayerListLocalizeGameText = require(script.Flags.FFlagPlayerListLocalizeGameText),
+        FFlagPlayerListContrastingTeamText = require(script.Flags.FFlagPlayerListContrastingTeamText),
+        FFlagEnablePlayerListExposureEvents = require(script.Flags.FFlagEnablePlayerListExposureEvents),
+        FStringPlayerListIXPLayer = require(script.Flags.FStringPlayerListIXPLayer),
+    },
+    Hooks = {
+        useLeaderboardStore = require(script.Hooks.useLeaderboardStore),
+        useLegacyVisibilityMirror = require(script.Hooks.useLegacyVisibilityMirror),
+        usePlayerListFocusNavigation = usePlayerListFocusNavigation,
+        usePlatformLeaderboard = require(script.Hooks.usePlatformLeaderboard),
+    },
+    Common = {
+        LayoutValuesContext = require(script.Common.LayoutValuesContext),
+        CreateLayoutValues = require(script.Common.CreateLayoutValues),
+        useLayoutValues = require(script.Common.useLayoutValues),
+        isReskinConsoleMobileRoute = require(script.Common.isReskinConsoleMobileRoute),
+        useSignalMapState = require(script.Common.useSignalMapState),
+        FormatStatString = require(script.Common.FormatStatString),
+        Constants = require(script.Common.Constants),
+        PlayerListVisibilityStore = require(script.Common.PlayerListVisibilityStore),
+        computeStatColumns = require(script.Common.computeStatColumns),
+        PlatformLeaderboardStoreContext = require(script.Common.PlatformLeaderboardStoreContext),
+        GameTextTranslatorContext = require(script.Common.GameTextTranslatorContext),
+        getContrastingContentStyle = require(script.Common.getContrastingContentStyle),
+    },
+    Container = {
+        PlayerListContainer = require(script.Components.Containers.PlayerListContainer),
+        PlatformLeaderboardContainer = require(script.Components.Containers.PlatformLeaderboardContainer),
+    },
+    PlayerContextualMenuStore = PlayerContextualMenuStore,
+    PlayerListContextMenuTelemetryAction = PlayerListContextMenuTelemetryAction,
+    builderIcon = require(script.Common.builderIcon),
+    resolveDisplayName = require(script.Common.resolveDisplayName),
+    getHeadshotThumbnail = require(script.Common.getHeadshotThumbnail),
+    Presentation = {
+        EntryFrameView = require(script.Components.Presentation.EntryFrameView),
+        StatEntryView = require(script.Components.Presentation.StatEntryView),
+        PlayerListPanel = require(script.Components.Presentation.PlayerListPanel),
+        PlayerContextualMenuView = require(script.Components.Presentation.PlayerContextualMenuView),
+        LeaderboardScrim = require(script.Components.Presentation.LeaderboardScrim),
+        LeaderboardTabs = require(script.Components.Presentation.LeaderboardTabs),
+        LeaderboardTabsBody = require(script.Components.Presentation.LeaderboardTabsBody),
+        LegacyTwoTabsBody = require(script.Components.Presentation.LegacyTwoTabsBody),
+        EmptyAndErrorStates = require(script.Components.Presentation.EmptyAndErrorStates),
+        PlatformLeaderboardView = require(script.Components.Presentation.PlatformLeaderboardView),
+        PlatformEntryView = require(script.Components.Presentation.PlatformEntryView),
+        TabbedLeaderboardBody = require(script.Components.Presentation.TabbedLeaderboardBody),
+    },
+}

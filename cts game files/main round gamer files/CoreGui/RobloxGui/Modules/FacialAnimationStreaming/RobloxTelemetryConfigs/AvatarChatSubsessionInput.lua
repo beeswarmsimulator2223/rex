@@ -1,0 +1,16 @@
+-- Script path: game:GetService("CoreGui").RobloxGui.Modules.FacialAnimationStreaming.RobloxTelemetryConfigs.AvatarChatSubsessionInput
+-- Decompile time: 0.62 ms
+
+local CorePackages = game:GetService("CorePackages")
+local LoggingProtocol = require(CorePackages.Workspace.Packages.LoggingProtocol)
+
+game:DefineFastInt("AvatarChatSubsessionInputEventThrottleHundrethsPercent", 0)
+
+return {
+    eventName = "avatarChatSubsessionInput",
+    description = "Report user camera/mic settings for Avatar Chat to EventIngest.",
+    links = "https://roblox.atlassian.net/wiki/spaces/DA/pages/1857851197/Logging+Specs+Subsession+Analytics",
+    backends = {LoggingProtocol.TelemetryBackends.EventIngest},
+    throttlingPercentage = game:GetFastInt("AvatarChatSubsessionInputEventThrottleHundrethsPercent"),
+    lastUpdated = {22, 10, 17},
+}

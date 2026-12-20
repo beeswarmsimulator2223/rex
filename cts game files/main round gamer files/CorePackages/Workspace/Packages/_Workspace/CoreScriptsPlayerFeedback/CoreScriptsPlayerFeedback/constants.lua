@@ -1,0 +1,15 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.CoreScriptsPlayerFeedback.CoreScriptsPlayerFeedback.constants
+-- Decompile time: 0.31 ms
+
+return {
+    DELAYED_INPUT_ANIM_SEC = 2,
+    MIN_TEXTBOX_HEIGHT = 80,
+    MAX_TEXTBOX_HEIGHT = 120,
+    TWEEN_DURATION = 0.3,
+    HIDE_OFFSET = -400,
+    SHOW_OFFSET = 0,
+    MIN_FEEDBACK_LENGTH = 10,
+    MAX_FEEDBACK_LENGTH = 500,
+    MAX_PLAYER_SUPPORT_LENGTH = 1000,
+    PLAYER_SUPPORT_CATEGORIES_REQUIRING_USER_ID = {TICKET_CATEGORY_DATA_RESTORE_REQUEST = true, TICKET_CATEGORY_PURCHASING_ISSUE = true},
+}

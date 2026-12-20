@@ -1,0 +1,15 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.Moments.Moments.Components.SwipeableToast.Constants
+-- Decompile time: 0.43 ms
+
+return {
+    PULL_CANVAS_RANGE = 10000,
+    PULL_LIMIT = 64,
+    PULL_RESISTANCE = 0.55,
+    EXIT_MARGIN = 24,
+    THROW_SENSITIVITY = 0.425531914893617,
+    DISMISS_FRACTION = 0.5,
+    ANIMATION_SPEED = 4,
+    POSITION_THRESHOLD = 0.5,
+    VELOCITY_THRESHOLD = 1,
+    MAX_SPRING_DELTA = 0.03333333333333333,
+}

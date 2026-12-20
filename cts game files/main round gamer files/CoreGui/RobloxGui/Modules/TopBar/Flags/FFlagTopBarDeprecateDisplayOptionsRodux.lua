@@ -1,0 +1,18 @@
+-- Script path: game:GetService("CoreGui").RobloxGui.Modules.TopBar.Flags.FFlagTopBarDeprecateDisplayOptionsRodux
+-- Decompile time: 1.89 ms
+
+local CorePackages = game:GetService("CorePackages")
+local FFlagEnableConsoleExpControls = (require(CorePackages.Workspace.Packages.SharedFlags)).FFlagEnableConsoleExpControls
+local Enabled = (require(CorePackages.Workspace.Packages.Chrome)).Enabled
+local FFlagTopBarDeprecateGamepadNavigationDialogRodux = require(script.Parent.FFlagTopBarDeprecateGamepadNavigationDialogRodux)
+local CoreGuiCommon = require(CorePackages.Workspace.Packages.CoreGuiCommon)
+local FFlagTopBarSignalizeMenuOpen = CoreGuiCommon.Flags.FFlagTopBarSignalizeMenuOpen
+local FFlagTopBarSignalizeKeepOutAreas = CoreGuiCommon.Flags.FFlagTopBarSignalizeKeepOutAreas
+local FFlagTopBarSignalizeScreenSize = CoreGuiCommon.Flags.FFlagTopBarSignalizeScreenSize
+
+return game:DefineFastFlag("TopBarDeprecateDisplayOptionsRodux2", false)
+    and Enabled()
+        and FFlagEnableConsoleExpControls
+            and FFlagTopBarDeprecateGamepadNavigationDialogRodux
+                and FFlagTopBarSignalizeMenuOpen
+                    and FFlagTopBarSignalizeKeepOutAreas and FFlagTopBarSignalizeScreenSize

@@ -1,0 +1,8 @@
+-- Script path: game:GetService("CorePackages").Packages._Index.ServiceContractsProto.ServiceContractsProto.roblox.apppageplatform.devstore.v1beta1
+-- Decompile time: 0.42 ms
+
+require(script.Parent.Parent.Parent.Parent.proto)
+return {
+    dev_store_see_all = require(script.dev_store_see_all),
+    game_item_details_page = require(script.game_item_details_page),
+}

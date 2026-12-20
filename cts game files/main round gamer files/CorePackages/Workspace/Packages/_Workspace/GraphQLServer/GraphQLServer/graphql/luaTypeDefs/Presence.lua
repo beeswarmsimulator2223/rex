@@ -1,0 +1,4 @@
+-- Script path: game:GetService("CorePackages").Workspace.Packages._Workspace.GraphQLServer.GraphQLServer.graphql.luaTypeDefs.Presence
+-- Decompile time: 0.21 ms
+
+return "    enum PresenceType {\n        InGame,\n        Online,\n        InStudio,\n        Offline,\n    }\n\n    interface Presence {\n        userPresenceType: PresenceType,\n        lastLocation: String,\n        lastOnline: String\n        gameId: String,\n        placeId: String,\n        rootPlaceId: String,\n        universeId: String,\n    }\n\n    type UserPresence implements Presence {\n        id: ID!\n        userPresenceType: PresenceType,\n        lastLocation: String,\n        lastOnline: String\n        gameId: String,\n        placeId: String,\n        rootPlaceId: String,\n        universeId: String,\n    }\n"
